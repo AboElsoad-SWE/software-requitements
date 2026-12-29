@@ -23,9 +23,12 @@ import bank from "./bank.json";
 import { groupQuestions, representative } from "./groups";
 import Books from "./Books";
 import { Example, answerTitle } from "./Example";
-const { items, papers } = bank;
+// Keep the original ordering solely to interpret older saved question numbers.
+const { items: archive, papers } = bank;
+const items = archive.filter((q) => q.ref);
 const groups = groupQuestions(items);
-const originalGroups = groupQuestions(items, { legacy: true });
+const previousGroups = groupQuestions(archive);
+const originalGroups = groupQuestions(archive, { legacy: true });
 const appearances = new Map(groups.flatMap((g) => g.map((q) => [q.id, g])));
 function source(q) {
   const [year, name, academic] = papers[q.paper];
@@ -162,12 +165,12 @@ export default function Quiz() {
     patch({ tab: t, paper: p });
     shift(null);
   }
-  const pool = items.filter(
-    (x) =>
-      tab === tabs[0] ||
-      papers[x.paper][0] === tab ||
-      (tab === "Bookmarks" && r[x.id]?.star),
-  );
+  const matchesTab = (x) =>
+    tab === tabs[0] ||
+    papers[x.paper][0] === tab ||
+    (tab === "Bookmarks" && r[x.id]?.star);
+  const pool = items.filter(matchesTab);
+  const bookmarkCount = items.filter((q) => r[q.id]?.star).length;
   const all = tab === tabs[0] && !paper;
   const essays = tab === "Essays" || papers[paper]?.[0] === "Essays";
   const filtered = pool.filter((x) => !paper || x.paper === paper);
@@ -176,16 +179,33 @@ export default function Quiz() {
       ? activeGroups.map((g) => representative(g, r))
       : filtered,
     size = list.length,
-    key = activeGroups ? "grouped:" + (paper || tab) : paper || tab;
-  const legacyItem = all
-    ? (originalGroups[positions.uniqueQuestions]?.[0] ??
-      items[positions[tabs[0]]])
-    : filtered[positions[paper || tab]];
-  const initial =
-    activeGroups && legacyItem
-      ? activeGroups.findIndex((g) => g.includes(legacyItem))
-      : 0;
-  const i = Math.min(positions[key] ?? initial, Math.max(0, size - 1)),
+    view = paper || tab,
+    key = "lecture:" + view;
+  function resume() {
+    if (positions[key] != null) return positions[key];
+    const oldItems = archive.filter(
+      (q) => matchesTab(q) && (!paper || q.paper === paper),
+    );
+    const groupedIndex = positions["grouped:" + view];
+    let oldList = oldItems,
+      index = positions[view] ?? 0;
+    if (activeGroups && groupedIndex != null) {
+      oldList = (all ? previousGroups : groupQuestions(oldItems)).map(
+        (g) => g[0],
+      );
+      index = groupedIndex;
+    } else if (all && positions.uniqueQuestions != null) {
+      oldList = originalGroups.map((g) => g[0]);
+      index = positions.uniqueQuestions;
+    }
+    // When a saved prompt is hidden, resume at the next available one.
+    const target = oldList.slice(index).find((q) => q.ref);
+    if (!target) return Math.max(0, size - 1);
+    return activeGroups
+      ? activeGroups.findIndex((g) => g.includes(target))
+      : list.indexOf(target);
+  }
+  const i = Math.max(0, Math.min(resume(), size - 1)),
     x = list[i],
     a = r[x?.id] || {},
     otherSources =
@@ -305,9 +325,8 @@ export default function Quiz() {
                 <Bookmark />
               ) : null}
               {t}
-              {t === "Bookmarks" &&
-              Object.values(r).filter((v) => v.star).length > 0
-                ? " (" + Object.values(r).filter((v) => v.star).length + ")"
+              {t === "Bookmarks" && bookmarkCount > 0
+                ? " (" + bookmarkCount + ")"
                 : ""}
             </button>
           ))}

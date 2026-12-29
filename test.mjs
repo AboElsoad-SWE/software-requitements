@@ -3,9 +3,9 @@ import { pathToFileURL } from "node:url";
 import assert from "node:assert/strict";
 import bank from "./bank.json" with { type: "json" };
 import { groupQuestions } from "./groups.js";
-const groups = groupQuestions(bank.items);
-assert.equal(groups.length, 156);
-assert.equal(groups.flat().length, 262);
+const groups = groupQuestions(bank.items.filter((q) => q.ref));
+assert.equal(groups.length, 150);
+assert.equal(groups.flat().length, 256);
 const seen = new Set();
 for (const group of groups) {
   for (const prompt of new Set(
@@ -24,7 +24,7 @@ try {
   let l = (s) => p.locator(s),
     click = (s) => l(s).click();
   await l("article").waitFor();
-  assert.match(await l(".num").innerText(), /of 156/);
+  assert.match(await l(".num").innerText(), /of 150/);
   await click("summary");
   assert.match(await l("details").innerText(), /2025.*Q10/);
   await click("summary");
@@ -38,7 +38,7 @@ try {
   await click(".grid button:nth-child(11)");
   assert.match(await l(".source").innerText(), /Model 2.*Q3/);
   await l(".feedback.right").waitFor();
-  assert.match(await l(".progress").innerText(), /1 of 156/);
+  assert.match(await l(".progress").innerText(), /1 of 150/);
   await click(".grid button:first-child");
   for (let width of [1300, 390, 320]) {
     await p.setViewportSize({ width, height: 920 });
@@ -65,7 +65,7 @@ try {
     await p.getByText(name, { exact: true }).first().click();
     console.log(name, await l(".num").innerText());
   }
-  assert.match(await l(".num").innerText(), /of 70/);
+  assert.match(await l(".num").innerText(), /of 64/);
   await l("select").selectOption("DIA");
   assert.match(await l(".num").innerText(), /of 17/);
   await click(".grid button:nth-child(13)");
@@ -115,7 +115,7 @@ try {
   const before = await savedMCQs();
   assert.equal(Object.keys(before.Student).length, 3);
   await click('nav button:has-text("Essays")');
-  await click(".grid button:nth-child(5)");
+  await click(".grid button:nth-child(3)");
   await click(".actions .primary");
   await l(".feedback.revealed").waitFor();
   assert.match(await l(".feedback").innerText(), /Requirements elicitation/);
