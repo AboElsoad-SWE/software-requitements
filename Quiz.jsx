@@ -20,8 +20,22 @@ import {
   ArrowLeft,
 } from "lucide-react";
 import bank from "./bank.json";
+import { groupQuestions, representative } from "./groups";
 import Books from "./Books";
 const { items, papers } = bank;
+const groups = groupQuestions(items);
+function source(q) {
+  const [year, name, academic] = papers[q.paper];
+  return (
+    (year === "Essays" ? "Essay bank" : year + " (" + academic + ")") +
+    " · " +
+    name +
+    " · Q" +
+    q.num +
+    " · PDF p. " +
+    q.page
+  );
+}
 const tabs = ["All questions", 2026, 2025, 2024, 2023, "Essays", "Bookmarks"];
 const defaults = { tab: tabs[0], paper: "", positions: {}, responses: {} };
 const storage = "swe131.practice.1";
@@ -131,15 +145,31 @@ export default function Quiz() {
       papers[x.paper][0] === tab ||
       (tab === "Bookmarks" && r[x.id]?.star),
   );
-  const list = pool.filter((x) => !paper || x.paper === paper),
+  const unique = tab === tabs[0] && !paper;
+  const list = unique
+      ? groups.map((g) => representative(g, r))
+      : pool.filter((x) => !paper || x.paper === paper),
     size = list.length,
-    key = paper || tab;
-  const i = Math.min(positions[key] || 0, Math.max(0, size - 1)),
+    key = unique ? "uniqueQuestions" : paper || tab;
+  const legacyItem = unique && items[positions[tabs[0]]];
+  const initial = legacyItem
+    ? groups.findIndex((g) => g.includes(legacyItem))
+    : 0;
+  const i = Math.min(positions[key] ?? initial, Math.max(0, size - 1)),
     x = list[i],
     a = r[x?.id] || {},
-    info = papers[x?.paper];
+    otherSources = unique ? groups[i].filter((q) => q.id !== x) : [];
   function update(v) {
-    patch({ responses: { ...r, [x.id]: { ...a, ...v } } });
+    patch({
+      responses: {
+        ...r,
+        [x.id]: {
+          ...a,
+          ...v,
+          ...("star" in v ? {} : { attemptedAt: Date.now() }),
+        },
+      },
+    });
   }
   function go(j) {
     shift(null);
@@ -181,7 +211,7 @@ export default function Quiz() {
     )
       return;
     const next = { ...r };
-    for (const q of list) next[q.id] = { star: r[q.id]?.star };
+    for (const q of unique ? items : list) next[q.id] = { star: r[q.id]?.star };
     patch({ responses: next, positions: { ...positions, [key]: 0 } });
     shift(null);
     show("");
@@ -214,7 +244,7 @@ export default function Quiz() {
             <div className="label">EXAM PRACTICE</div>
             <h1>Software Requirements Analysis</h1>
             <p>
-              {items.length} questions <span>·</span> 7 exam papers{" "}
+              {groups.length} unique questions <span>·</span> 7 exam papers{" "}
               <span>·</span> 8 lecture files
             </p>
           </div>
@@ -260,11 +290,19 @@ export default function Quiz() {
               <h2>{x.q}</h2>
               <div className="source">
                 <FileText />
-                {info[0] === "Essays"
-                  ? "Essay bank"
-                  : info[0] + " (" + info[2] + ")"}{" "}
-                · {info[1]} · Q{x.num} · PDF p. {x.page}
+                {source(x)}
               </div>
+              {otherSources.length > 0 && (
+                <details key={x.id} className="appearances">
+                  <summary>
+                    Also appears in {otherSources.length} other{" "}
+                    {otherSources.length === 1 ? "place" : "places"}
+                  </summary>
+                  {otherSources.map((q) => (
+                    <div key={q.id}>{source(q)}</div>
+                  ))}
+                </details>
+              )}
               {x.options ? (
                 <div className="choices">
                   {x.options.map((opt, j) => {

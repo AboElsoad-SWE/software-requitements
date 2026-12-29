@@ -1,3 +1,18 @@
+.appearances {
+  margin-top: 8px;
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.appearances summary {
+  cursor: pointer;
+  color: #bc411e;
+  font-weight: 550;
+  width: fit-content;
+}
+.appearances div {
+  margin: 5px 0 0 17px;
+}
 @font-face {
   font-family: Inter;
   src: url("./node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2");

@@ -1,6 +1,20 @@
 import { chromium } from "playwright";
 import { pathToFileURL } from "node:url";
 import assert from "node:assert/strict";
+import bank from "./bank.json" with { type: "json" };
+import { groupQuestions } from "./groups.js";
+const groups = groupQuestions(bank.items);
+assert.equal(groups.length, 157);
+assert.equal(groups.flat().length, 262);
+const seen = new Set();
+for (const group of groups) {
+  for (const prompt of new Set(
+    group.map((x) => x.q.toLowerCase().replace(/[^a-z0-9]/g, "")),
+  )) {
+    assert(!seen.has(prompt), prompt);
+    seen.add(prompt);
+  }
+}
 let browser = await chromium.launch({ channel: "chrome" });
 try {
   let p = await browser.newPage({ viewport: { width: 1300, height: 960 } });
@@ -10,6 +24,22 @@ try {
   let l = (s) => p.locator(s),
     click = (s) => l(s).click();
   await l("article").waitFor();
+  assert.match(await l(".num").innerText(), /of 157/);
+  await click("summary");
+  assert.match(await l("details").innerText(), /2025.*Q10/);
+  await click("summary");
+  await l("select").selectOption("26B");
+  assert.match(await l(".num").innerText(), /of 10/);
+  await click(".grid button:nth-child(3)");
+  await click(".choice:nth-child(2)");
+  await click(".actions .primary");
+  await l(".feedback.right").waitFor();
+  await l("select").selectOption("");
+  await click(".grid button:nth-child(11)");
+  assert.match(await l(".source").innerText(), /Model 2.*Q3/);
+  await l(".feedback.right").waitFor();
+  assert.match(await l(".progress").innerText(), /1 of 157/);
+  await click(".grid button:first-child");
   for (let width of [1300, 390, 320]) {
     await p.setViewportSize({ width, height: 920 });
     await p.screenshot({ path: "out/ui" + width + ".jpg" });
