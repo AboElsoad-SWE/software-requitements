@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import bank from "./bank.json" with { type: "json" };
 import { groupQuestions } from "./groups.js";
 const groups = groupQuestions(bank.items);
-assert.equal(groups.length, 157);
+assert.equal(groups.length, 156);
 assert.equal(groups.flat().length, 262);
 const seen = new Set();
 for (const group of groups) {
@@ -24,7 +24,7 @@ try {
   let l = (s) => p.locator(s),
     click = (s) => l(s).click();
   await l("article").waitFor();
-  assert.match(await l(".num").innerText(), /of 157/);
+  assert.match(await l(".num").innerText(), /of 156/);
   await click("summary");
   assert.match(await l("details").innerText(), /2025.*Q10/);
   await click("summary");
@@ -38,7 +38,7 @@ try {
   await click(".grid button:nth-child(11)");
   assert.match(await l(".source").innerText(), /Model 2.*Q3/);
   await l(".feedback.right").waitFor();
-  assert.match(await l(".progress").innerText(), /1 of 157/);
+  assert.match(await l(".progress").innerText(), /1 of 156/);
   await click(".grid button:first-child");
   for (let width of [1300, 390, 320]) {
     await p.setViewportSize({ width, height: 920 });
@@ -65,7 +65,13 @@ try {
     await p.getByText(name, { exact: true }).first().click();
     console.log(name, await l(".num").innerText());
   }
+  assert.match(await l(".num").innerText(), /of 70/);
   await l("select").selectOption("DIA");
+  assert.match(await l(".num").innerText(), /of 17/);
+  await click(".grid button:nth-child(13)");
+  await click("summary");
+  assert.match(await l("details").innerText(), /Q18.*Order Lifecycle/);
+  await click(".grid button:first-child");
   await l("textarea").fill("sketch");
   let b = await l(".pad").boundingBox();
   await p.mouse.move(b.x + 10, b.y + 20);

@@ -65,11 +65,13 @@ for (const line of repeated) {
   const ids = line.trim().split(/\s+/);
   for (const id of ids) aliases.set(id, ids[0]);
 }
-export function groupQuestions(items) {
+export function groupQuestions(items, { legacy = false } = {}) {
   const groups = new Map();
   for (const x of items) {
     const key =
-      aliases.get(x.id) ?? x.q.toLowerCase().replace(/[^a-z0-9]/g, "");
+      !legacy && ["DIA-13", "DIA-18"].includes(x.id)
+        ? "order-state-diagram"
+        : (aliases.get(x.id) ?? x.q.toLowerCase().replace(/[^a-z0-9]/g, ""));
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(x);
   }

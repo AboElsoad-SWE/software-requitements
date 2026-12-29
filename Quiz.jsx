@@ -24,6 +24,8 @@ import { groupQuestions, representative } from "./groups";
 import Books from "./Books";
 const { items, papers } = bank;
 const groups = groupQuestions(items);
+const originalGroups = groupQuestions(items, { legacy: true });
+const appearances = new Map(groups.flatMap((g) => g.map((q) => [q.id, g])));
 function source(q) {
   const [year, name, academic] = papers[q.paper];
   return (
@@ -145,20 +147,28 @@ export default function Quiz() {
       papers[x.paper][0] === tab ||
       (tab === "Bookmarks" && r[x.id]?.star),
   );
-  const unique = tab === tabs[0] && !paper;
-  const list = unique
-      ? groups.map((g) => representative(g, r))
-      : pool.filter((x) => !paper || x.paper === paper),
+  const all = tab === tabs[0] && !paper;
+  const essays = tab === "Essays" || papers[paper]?.[0] === "Essays";
+  const filtered = pool.filter((x) => !paper || x.paper === paper);
+  const activeGroups = all ? groups : essays ? groupQuestions(filtered) : null;
+  const list = activeGroups
+      ? activeGroups.map((g) => representative(g, r))
+      : filtered,
     size = list.length,
-    key = unique ? "uniqueQuestions" : paper || tab;
-  const legacyItem = unique && items[positions[tabs[0]]];
-  const initial = legacyItem
-    ? groups.findIndex((g) => g.includes(legacyItem))
-    : 0;
+    key = activeGroups ? "grouped:" + (paper || tab) : paper || tab;
+  const legacyItem = all
+    ? (originalGroups[positions.uniqueQuestions]?.[0] ??
+      items[positions[tabs[0]]])
+    : filtered[positions[paper || tab]];
+  const initial =
+    activeGroups && legacyItem
+      ? activeGroups.findIndex((g) => g.includes(legacyItem))
+      : 0;
   const i = Math.min(positions[key] ?? initial, Math.max(0, size - 1)),
     x = list[i],
     a = r[x?.id] || {},
-    otherSources = unique ? groups[i].filter((q) => q.id !== x) : [];
+    otherSources =
+      activeGroups && x ? appearances.get(x.id).filter((q) => q.id !== x) : [];
   function update(v) {
     patch({
       responses: {
@@ -211,7 +221,7 @@ export default function Quiz() {
     )
       return;
     const next = { ...r };
-    for (const q of unique ? items : list) next[q.id] = { star: r[q.id]?.star };
+    for (const q of filtered) next[q.id] = { star: r[q.id]?.star };
     patch({ responses: next, positions: { ...positions, [key]: 0 } });
     shift(null);
     show("");
@@ -299,7 +309,10 @@ export default function Quiz() {
                     {otherSources.length === 1 ? "place" : "places"}
                   </summary>
                   {otherSources.map((q) => (
-                    <div key={q.id}>{source(q)}</div>
+                    <div key={q.id}>
+                      {source(q)}
+                      {q.kind === "Diagram" && " — " + q.q}
+                    </div>
                   ))}
                 </details>
               )}
