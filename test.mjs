@@ -2,8 +2,19 @@ import { chromium } from "playwright";
 import { pathToFileURL } from "node:url";
 import assert from "node:assert/strict";
 import bank from "./bank.json" with { type: "json" };
-import { groupQuestions } from "./groups.js";
-const groups = groupQuestions(bank.items.filter((q) => q.ref));
+import { groupQuestions, isAvailable } from "./groups.js";
+const groups = groupQuestions(bank.items.filter(isAvailable));
+assert.deepEqual(
+  bank.items.filter((q) => !isAvailable(q)).map((q) => q.id),
+  ["DEF-1", "DEF-2", "LST-1", "LST-2", "LST-3", "LST-25"],
+);
+for (const q of bank.items) {
+  if (q.ref || q.options || bank.papers[q.paper][0] !== "Essays")
+    assert(isAvailable(q), q.id);
+  if (q.options || bank.papers[q.paper][0] !== "Essays")
+    assert(isAvailable({ ...q, ref: null }), q.id);
+  assert(isAvailable({ ...q, ref: "lecture reference" }), q.id);
+}
 assert.equal(groups.length, 150);
 assert.equal(groups.flat().length, 256);
 const seen = new Set();

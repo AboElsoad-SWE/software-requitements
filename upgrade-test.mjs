@@ -2,8 +2,8 @@ import { chromium } from "playwright";
 import { pathToFileURL } from "node:url";
 import assert from "node:assert/strict";
 import bank from "./bank.json" with { type: "json" };
-import { groupQuestions } from "./groups.js";
-const hidden = bank.items.filter((q) => !q.ref);
+import { groupQuestions, isAvailable } from "./groups.js";
+const hidden = bank.items.filter((q) => !isAvailable(q));
 assert.equal(hidden.length, 6);
 const archived = Object.fromEntries(
   hidden.map((q) => [

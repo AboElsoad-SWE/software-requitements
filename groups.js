@@ -1,3 +1,21 @@
+// The six unreferenced prompts belong to the undated essay bank only.
+const excludedEssays = new Set([
+  "DEF-1",
+  "DEF-2",
+  "LST-1",
+  "LST-2",
+  "LST-3",
+  "LST-25",
+]);
+export function isAvailable(q) {
+  return !(
+    excludedEssays.has(q.id) &&
+    !q.options &&
+    !q.ref &&
+    (q.paper === "DEF" || q.paper === "LST")
+  );
+}
+
 // Each row identifies equivalent prompts, even when the options or wording differ.
 // Keep separate questions that share a lecture topic but ask different things.
 const repeated = `

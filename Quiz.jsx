@@ -20,12 +20,12 @@ import {
   ArrowLeft,
 } from "lucide-react";
 import bank from "./bank.json";
-import { groupQuestions, representative } from "./groups";
+import { groupQuestions, representative, isAvailable } from "./groups";
 import Books from "./Books";
 import { Example, answerTitle } from "./Example";
 // Keep the original ordering solely to interpret older saved question numbers.
 const { items: archive, papers } = bank;
-const items = archive.filter((q) => q.ref);
+const items = archive.filter(isAvailable);
 const groups = groupQuestions(items);
 const previousGroups = groupQuestions(archive);
 const originalGroups = groupQuestions(archive, { legacy: true });
@@ -199,7 +199,7 @@ export default function Quiz() {
       index = positions.uniqueQuestions;
     }
     // When a saved prompt is hidden, resume at the next available one.
-    const target = oldList.slice(index).find((q) => q.ref);
+    const target = oldList.slice(index).find(isAvailable);
     if (!target) return Math.max(0, size - 1);
     return activeGroups
       ? activeGroups.findIndex((g) => g.includes(target))
