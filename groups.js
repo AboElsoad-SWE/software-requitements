@@ -79,6 +79,10 @@ export function groupQuestions(items, { legacy = false } = {}) {
 }
 // Keep each saved response paired with its original choices, including shuffled versions.
 export function representative(group, responses) {
+  // Self-marking a matching essay must not replace an existing MCQ attempt in All.
+  const attemptedChoices = group.filter(
+    (x) => x.options && (responses[x.id]?.checked || responses[x.id]?.value),
+  );
   function rank(x) {
     const a = responses[x.id];
     return (
@@ -86,5 +90,7 @@ export function representative(group, responses) {
       (a?.checked ? 3 : a?.value || a?.lines?.length ? 2 : a?.star ? 1 : 0)
     );
   }
-  return group.reduce((best, x) => (rank(x) > rank(best) ? x : best));
+  return (attemptedChoices.length ? attemptedChoices : group).reduce(
+    (best, x) => (rank(x) > rank(best) ? x : best),
+  );
 }

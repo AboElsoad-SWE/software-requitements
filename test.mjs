@@ -81,11 +81,61 @@ try {
   await p.reload();
   await l(".pad polyline").waitFor();
   assert.equal(await l("textarea").inputValue(), "sketch");
+  await p.getByRole("button", { name: "Show answer", exact: true }).click();
+  await l(".feedback.revealed").waitFor();
+  await l("figure img").evaluate((img) => img.decode());
+  await click(".self-mark .no");
+  await l(".grid .wrong").waitFor();
+  await click(".self-mark .yes");
+  await p.reload();
+  await l(".feedback.right").waitFor();
+  assert.equal(await l("textarea").inputValue(), "sketch");
   await click(".person");
   await click(".profile:first-of-type");
   await l(".feedback.wrong").waitFor();
   await click("nav button:last-child");
   await l(".feedback.right").waitFor();
+  const savedMCQs = () =>
+    p.evaluate(
+      (ids) => {
+        const profiles = JSON.parse(
+          localStorage.getItem("swe131.practice.1"),
+        ).people;
+        return Object.fromEntries(
+          Object.entries(profiles).map(([name, pr]) => [
+            name,
+            Object.fromEntries(
+              Object.entries(pr.responses).filter(([id]) => ids.includes(id)),
+            ),
+          ]),
+        );
+      },
+      bank.items.filter((x) => x.options).map((x) => x.id),
+    );
+  const before = await savedMCQs();
+  assert.equal(Object.keys(before.Student).length, 3);
+  await click('nav button:has-text("Essays")');
+  await click(".grid button:nth-child(5)");
+  await click(".actions .primary");
+  await l(".feedback.revealed").waitFor();
+  assert.match(await l(".feedback").innerText(), /Requirements elicitation/);
+  await click(".self-mark .no");
+  await p.reload();
+  await l(".feedback.wrong").waitFor();
+  await click(".progress button");
+  assert.match(await l("dialog").innerText(), /1 incorrect/);
+  await click(".close");
+  await click(".feedback > button");
+  await l(".feedback").waitFor({ state: "hidden" });
+  await click(".actions .primary");
+  await click(".self-mark .yes");
+  await l(".feedback.right").waitFor();
+  assert.deepEqual(await savedMCQs(), before);
+  p.once("dialog", (d) => d.accept());
+  await click(".restart");
+  await l(".grid .right").waitFor({ state: "hidden" });
+  assert.deepEqual(await savedMCQs(), before);
+  console.log("Essay ratings, retry and reset preserved saved MCQs");
   console.log("passed");
 } finally {
   await browser.close();

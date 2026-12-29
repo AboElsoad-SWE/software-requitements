@@ -479,11 +479,6 @@ small {
   color: #ac342e;
   border-color: #f09c96;
 }
-.review,
-.grid .review {
-  background: #edf4ff;
-  color: #274d87;
-}
 .grid .draft {
   border-color: #ed9c78;
   background: #fff6ee;
@@ -673,5 +668,91 @@ textarea {
   }
   .kind {
     font-size: 10px;
+  }
+}
+.feedback.revealed,
+.review,
+.grid .review,
+.grid .revealed {
+  background: #fff6e9;
+  color: #694321;
+  border-color: #e6caaa;
+}
+.feedback figure {
+  margin: 16px 0;
+}
+.feedback figcaption {
+  font-weight: 650;
+  line-height: 1.5;
+}
+.figure-view {
+  margin-top: 10px;
+  background: white;
+  border-radius: 10px;
+  overflow: auto;
+  max-height: 440px;
+  padding: 10px;
+}
+.figure-view img {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  margin: auto;
+  filter: grayscale(1);
+}
+.self-mark {
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #0002;
+}
+.self-mark > div {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.self-mark button {
+  flex: 1;
+  min-width: 128px;
+  background: white;
+  border: 1px solid currentColor;
+  padding: 12px 6px;
+  border-radius: 10px;
+  font-weight: 650;
+}
+.self-mark .yes {
+  color: #126441;
+}
+.self-mark .no {
+  color: #a72b2b;
+}
+.self-mark .yes:is([aria-pressed="true"], :hover) {
+  background: #137349;
+  color: white;
+}
+.self-mark .no:is([aria-pressed="true"], :hover) {
+  background: #af3333;
+  color: white;
+}
+.grid button[aria-current].right {
+  background: #137349;
+  border-color: #137349;
+  color: white;
+}
+.grid button[aria-current].wrong {
+  background: #af3333;
+  border-color: #af3333;
+  color: white;
+}
+@media (max-width: 580px) {
+  .figure-view img {
+    width: 440px;
+  }
+  .self-mark > div {
+    gap: 6px;
+  }
+  .self-mark button {
+    min-width: 110px;
+    gap: 4px;
+    font-size: 12px;
   }
 }

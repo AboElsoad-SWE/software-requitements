@@ -22,6 +22,7 @@ import {
 import bank from "./bank.json";
 import { groupQuestions, representative } from "./groups";
 import Books from "./Books";
+import { Example, answerTitle } from "./Example";
 const { items, papers } = bank;
 const groups = groupQuestions(items);
 const originalGroups = groupQuestions(items, { legacy: true });
@@ -89,6 +90,7 @@ function Sketch({ lines, save }) {
 }
 const has = (a) => !!(a?.value?.trim() || a?.lines?.length);
 function status(x, a) {
+  if (!x.options && a?.checked) return a.rating || "revealed";
   return !a?.checked
     ? has(a)
       ? "draft"
@@ -108,7 +110,8 @@ export default function Quiz() {
     [error, warn] = useState(false),
     [modal, show] = useState(""),
     [offset, shift] = useState(null);
-  const dialog = useRef(),
+  const feedback = useRef(),
+    dialog = useRef(),
     card = useRef();
   useEffect(() => {
     try {
@@ -126,13 +129,31 @@ export default function Quiz() {
     s = people[person],
     { tab, paper, positions, responses: r } = s;
   function write(next) {
-    set(next);
     try {
+      // Preserve newer responses from other tabs and untouched profiles.
+      const saved = JSON.parse(localStorage.getItem(storage) || "null");
+      if (saved) {
+        const name = next.person;
+        const prior = db.people[name];
+        const changed = next.people[name];
+        const current = Object.hasOwn(saved.people, name)
+          ? saved.people[name]
+          : null;
+        const responses = { ...current?.responses };
+        for (const [id, response] of Object.entries(changed.responses)) {
+          if (response !== prior?.responses[id]) responses[id] = response;
+        }
+        next.people = {
+          ...saved.people,
+          [name]: { ...current, ...changed, responses },
+        };
+      }
       localStorage.setItem(storage, JSON.stringify(next));
       warn(false);
     } catch {
       warn(true);
     }
+    set(next);
   }
   function patch(values) {
     write({ ...db, people: { ...people, [person]: { ...s, ...values } } });
@@ -175,11 +196,19 @@ export default function Quiz() {
         ...r,
         [x.id]: {
           ...a,
+          ...(!x.options && v.checked === false ? { rating: undefined } : {}),
           ...v,
           ...("star" in v ? {} : { attemptedAt: Date.now() }),
         },
       },
     });
+  }
+  function reveal() {
+    update({ checked: true });
+    if (!x.options)
+      requestAnimationFrame(() =>
+        feedback.current?.scrollIntoView({ block: "nearest" }),
+      );
   }
   function go(j) {
     shift(null);
@@ -191,6 +220,9 @@ export default function Quiz() {
   const count = (k) => list.filter((q) => status(q, r[q.id]) === k).length;
   const good = count("right"),
     bad = count("wrong"),
+    rated = list.filter(
+      (q) => !q.options && r[q.id]?.checked && r[q.id]?.rating,
+    ).length,
     done = good + bad + count("review"),
     pct = Math.floor((100 * done) / (size || 1));
   const start = Math.min(
@@ -363,14 +395,14 @@ export default function Quiz() {
                   )}
                   <textarea
                     aria-label="Your response"
-                    rows={x.kind === "Scientific term" ? 3 : 6}
+                    rows={x.kind === "Scientific term" ? 2 : 3}
                     value={a.value || ""}
                     placeholder={
                       x.kind === "Scientific term"
                         ? "Write the scientific term…"
                         : x.kind === "Diagram"
                           ? "Add notes or describe your diagram…"
-                          : "Write your answer…"
+                          : "Write your answer or answer in your head…"
                     }
                     onChange={(e) =>
                       update({ value: e.target.value, checked: false })
@@ -379,7 +411,11 @@ export default function Quiz() {
                 </>
               )}
               {a.checked && (
-                <section className={"feedback " + state} role="status">
+                <section
+                  ref={feedback}
+                  className={"feedback " + state}
+                  aria-live="polite"
+                >
                   <strong>
                     {graded
                       ? state === "right"
@@ -388,19 +424,47 @@ export default function Quiz() {
                           x.answer +
                           " — " +
                           x.options["ABCD".indexOf(x.answer)]
-                      : x.solution ||
-                        (!x.ref || x.answer === "?"
-                          ? "No confirmed answer"
-                          : "Self-review")}
+                      : x.options
+                        ? "No confirmed answer"
+                        : answerTitle(x)}
                   </strong>
                   <p>{x.why}</p>
+                  {x.kind === "Diagram" && <Example question={x} />}
                   {x.ref && (
                     <small>
                       <BookOpen />
                       {x.ref}
                     </small>
                   )}
-                  {!graded && <small>Excluded from automatic scoring</small>}
+                  {!x.options ? (
+                    <div className="self-mark">
+                      <strong>
+                        {a.rating
+                          ? a.rating === "right"
+                            ? "Marked correct"
+                            : "Marked incorrect"
+                          : "Did you get it right?"}
+                      </strong>
+                      <div>
+                        <button
+                          className="yes"
+                          aria-pressed={a.rating === "right"}
+                          onClick={() => update({ rating: "right" })}
+                        >
+                          <CheckCircle2 />I got it right
+                        </button>
+                        <button
+                          className="no"
+                          aria-pressed={a.rating === "wrong"}
+                          onClick={() => update({ rating: "wrong" })}
+                        >
+                          <XCircle />I got it wrong
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    !graded && <small>Excluded from automatic scoring</small>
+                  )}
                   <button
                     onClick={() =>
                       update({
@@ -432,7 +496,7 @@ export default function Quiz() {
                   disabled={!a.checked && !!x.options && !has(a)}
                   onClick={() =>
                     !a.checked
-                      ? update({ checked: true })
+                      ? reveal()
                       : i + 1 < size
                         ? go(i + 1)
                         : show("Results")
@@ -442,9 +506,11 @@ export default function Quiz() {
                     ? i + 1 < size
                       ? "Next question"
                       : "Results"
-                    : graded
-                      ? "Check answer"
-                      : "Review notes"}
+                    : !x.options
+                      ? "Show answer"
+                      : graded
+                        ? "Check answer"
+                        : "Review notes"}
                   <ArrowRight />
                 </button>
               </div>
@@ -588,8 +654,7 @@ export default function Quiz() {
           ) : (
             <>
               <p>
-                {good} correct · {bad} incorrect · {done - good - bad}{" "}
-                self-reviewed
+                {good} correct · {bad} incorrect · {count("review")} ungraded
               </p>
               <h2>
                 {good + bad
@@ -597,12 +662,15 @@ export default function Quiz() {
                   : "No scored answers yet"}
               </h2>
               <p>
-                Only checked multiple-choice answers supported by the slides
-                count toward accuracy.
+                Accuracy includes {good + bad - rated} graded multiple-choice
+                answers and {rated} essays you marked. Revealing an answer alone
+                does not count.
               </p>
               {["wrong", "unfinished"].map((v, j) => {
                 const idx = list.findIndex((q) =>
-                  j ? !r[q.id]?.checked : status(q, r[q.id]) === v,
+                  j
+                    ? !r[q.id]?.checked || status(q, r[q.id]) === "revealed"
+                    : status(q, r[q.id]) === v,
                 );
                 return (
                   idx >= 0 && (

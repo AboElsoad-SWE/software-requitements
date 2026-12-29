@@ -800,7 +800,7 @@
       "paper": "26F",
       "num": "3b",
       "page": 9,
-      "q": "The graphic representations of the workflow of activities and step-by- step actions with support for selection, repetition, and concurrency in a system.",
+      "q": "The graphic representations of the workflow of activities and step-by-step actions with support for selection, repetition, and concurrency in a system.",
       "kind": "Scientific term",
       "topic": "activity",
       "ref": "SRA_09 · slide 10",
@@ -3429,7 +3429,7 @@
       "q": "A collection of computer programs, data structures and documentation that provide desired features, functions and performance.",
       "kind": "Scientific term",
       "topic": "none",
-      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring.",
+      "why": "No answer is given in SRA_02 through SRA_09. You can still mark your own attempt or skip this question.",
       "solution": ""
     },
     {
@@ -3440,7 +3440,7 @@
       "q": "The systematic and disciplined approach to the development, operation and maintenance of software.",
       "kind": "Scientific term",
       "topic": "none",
-      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring.",
+      "why": "No answer is given in SRA_02 through SRA_09. You can still mark your own attempt or skip this question.",
       "solution": ""
     },
     {
@@ -3450,9 +3450,10 @@
       "page": 66,
       "q": "A reusable part of a software system that encapsulates data and processing.",
       "kind": "Scientific term",
-      "topic": "none",
-      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring.",
-      "solution": ""
+      "topic": "component",
+      "why": "Domain implementation can produce reusable components. The modeling lecture gives a database or user interface as examples of software components. The slides do not define encapsulation here.",
+      "solution": "Software component",
+      "ref": "SRA_02 · slide 4 / SRA_09 · slide 28"
     },
     {
       "id": "DEF-4",
@@ -3461,9 +3462,10 @@
       "page": 66,
       "q": "The ability of a software component to be used in many different programs or systems.",
       "kind": "Scientific term",
-      "topic": "none",
-      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring.",
-      "solution": ""
+      "topic": "reuseOnly",
+      "why": "The lecture describes systematic software reuse and reusable components that help build new systems. It does not give a separate formal name for the ability in this question.",
+      "solution": "",
+      "ref": "SRA_02 · slides 3–4"
     },
     {
       "id": "DEF-5",
@@ -3486,8 +3488,8 @@
       "kind": "Scientific term",
       "topic": "stake",
       "ref": "SRA_03 · slide 4",
-      "why": "The stakeholder chart gives internal and external examples, but does not give the full definition in this prompt.",
-      "solution": ""
+      "why": "The stakeholder chart distinguishes internal stakeholders, such as owners and employees, from external stakeholders, such as customers, suppliers and investors.",
+      "solution": "Stakeholder"
     },
     {
       "id": "DEF-7",
@@ -3935,7 +3937,7 @@
       "q": "List three main components of Computer Software",
       "kind": "List",
       "topic": "none",
-      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring."
+      "why": "No answer is given in SRA_02 through SRA_09. You can still mark your own attempt or skip this question."
     },
     {
       "id": "LST-2",
@@ -3945,7 +3947,7 @@
       "q": "List the Main characteristics of Software",
       "kind": "List",
       "topic": "none",
-      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring."
+      "why": "No answer is given in SRA_02 through SRA_09. You can still mark your own attempt or skip this question."
     },
     {
       "id": "LST-3",
@@ -3955,7 +3957,7 @@
       "q": "List the Differences between Software and Hardware",
       "kind": "List",
       "topic": "none",
-      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring."
+      "why": "No answer is given in SRA_02 through SRA_09. You can still mark your own attempt or skip this question."
     },
     {
       "id": "LST-4",
@@ -4196,7 +4198,7 @@
       "q": "List the Types of changes during Maintenance",
       "kind": "List",
       "topic": "none",
-      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring."
+      "why": "No answer is given in SRA_02 through SRA_09. You can still mark your own attempt or skip this question."
     },
     {
       "id": "LST-26",
@@ -4218,7 +4220,7 @@
       "kind": "List",
       "topic": "models",
       "ref": "SRA_08 · slides 3–4",
-      "why": "The slides compare Waterfall and Agile. They do not give an exhaustive list of process models."
+      "why": "Waterfall develops software sequentially from start to finish. Agile develops it iteratively and incrementally. These are the two models compared in the supplied slides."
     }
   ]
 }
