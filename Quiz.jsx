@@ -1,0 +1,575 @@
+"use client";
+import React, { useState, useEffect, useRef } from "react";
+import {
+  Layers,
+  Bookmark,
+  Check,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  ArrowRight,
+  BookOpen,
+  HardDrive,
+  RotateCcw,
+  X,
+  CheckCircle2,
+  XCircle,
+  UserRound,
+  Undo2,
+  FileText,
+  ArrowLeft,
+} from "lucide-react";
+import bank from "./bank.json";
+import Books from "./Books";
+const { items, papers } = bank;
+const tabs = ["All questions", 2026, 2025, 2024, 2023, "Essays", "Bookmarks"];
+const defaults = { tab: tabs[0], paper: "", positions: {}, responses: {} };
+const storage = "swe131.practice.1";
+function Sketch({ lines, save }) {
+  const current = useRef(null);
+  function draw(e, start) {
+    const b = e.currentTarget.getBoundingClientRect();
+    const point =
+      Math.round(((e.clientX - b.left) * 800) / b.width) +
+      "," +
+      Math.round(((e.clientY - b.top) * 400) / b.height);
+    if (start) {
+      e.currentTarget.setPointerCapture(e.pointerId);
+      current.current = [...lines, point];
+    } else if (current.current) {
+      let a = current.current;
+      a[a.length - 1] += " " + point;
+      current.current = [...a];
+    }
+    if (current.current) save(current.current);
+  }
+  return (
+    <>
+      <svg
+        aria-label="Drawing area"
+        className="pad"
+        viewBox="0 0 800 400"
+        onPointerDown={(e) => draw(e, true)}
+        onPointerMove={(e) => draw(e, false)}
+        onLostPointerCapture={() => (current.current = null)}
+      >
+        {lines.map((l, i) => (
+          <polyline
+            key={i}
+            points={l}
+            stroke="#223448"
+            strokeWidth="2.4"
+            fill="none"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        ))}
+      </svg>
+      <button disabled={!lines.length} onClick={() => save(lines.slice(0, -1))}>
+        <Undo2 /> Undo stroke
+      </button>
+    </>
+  );
+}
+const has = (a) => !!(a?.value?.trim() || a?.lines?.length);
+function status(x, a) {
+  return !a?.checked
+    ? has(a)
+      ? "draft"
+      : ""
+    : !x.answer || x.answer === "?"
+      ? "review"
+      : a.value === x.answer
+        ? "right"
+        : "wrong";
+}
+export default function Quiz() {
+  const [db, set] = useState({
+    person: "Student",
+    people: { Student: defaults },
+  });
+  const [ready, init] = useState(false),
+    [error, warn] = useState(false),
+    [modal, show] = useState(""),
+    [offset, shift] = useState(null);
+  const dialog = useRef(),
+    card = useRef();
+  useEffect(() => {
+    try {
+      const data = localStorage.getItem(storage);
+      if (data) set(JSON.parse(data));
+    } catch {
+      warn(true);
+    }
+    init(true);
+  }, []);
+  useEffect(() => {
+    if (modal) dialog.current?.showModal();
+  }, [modal]);
+  const { person, people } = db,
+    s = people[person],
+    { tab, paper, positions, responses: r } = s;
+  function write(next) {
+    set(next);
+    try {
+      localStorage.setItem(storage, JSON.stringify(next));
+      warn(false);
+    } catch {
+      warn(true);
+    }
+  }
+  function patch(values) {
+    write({ ...db, people: { ...people, [person]: { ...s, ...values } } });
+  }
+  function select(t, p = "") {
+    patch({ tab: t, paper: p });
+    shift(null);
+  }
+  const pool = items.filter(
+    (x) =>
+      tab === tabs[0] ||
+      papers[x.paper][0] === tab ||
+      (tab === "Bookmarks" && r[x.id]?.star),
+  );
+  const list = pool.filter((x) => !paper || x.paper === paper),
+    size = list.length,
+    key = paper || tab;
+  const i = Math.min(positions[key] || 0, Math.max(0, size - 1)),
+    x = list[i],
+    a = r[x?.id] || {},
+    info = papers[x?.paper];
+  function update(v) {
+    patch({ responses: { ...r, [x.id]: { ...a, ...v } } });
+  }
+  function go(j) {
+    shift(null);
+    patch({ positions: { ...positions, [key]: j } });
+    show("");
+    if (card.current?.getBoundingClientRect().top < 0 || innerWidth < 780)
+      card.current?.scrollIntoView({ block: "start" });
+  }
+  const count = (k) => list.filter((q) => status(q, r[q.id]) === k).length;
+  const good = count("right"),
+    bad = count("wrong"),
+    done = good + bad + count("review"),
+    pct = Math.floor((100 * done) / (size || 1));
+  const start = Math.min(
+    offset ?? Math.floor(i / 20) * 20,
+    Math.floor(Math.max(0, size - 1) / 20) * 20,
+  );
+  const state = x && status(x, a),
+    graded = x?.answer && x.answer !== "?";
+  function switchTo(name) {
+    if (!name) return;
+    write({
+      person: name,
+      people: {
+        ...people,
+        [name]: Object.hasOwn(people, name) ? people[name] : defaults,
+      },
+    });
+    show("");
+    shift(null);
+  }
+  function reset() {
+    if (
+      !confirm(
+        "Clear your answers for these " +
+          size +
+          " questions in every view? Bookmarks will stay.",
+      )
+    )
+      return;
+    const next = { ...r };
+    for (const q of list) next[q.id] = { star: r[q.id]?.star };
+    patch({ responses: next, positions: { ...positions, [key]: 0 } });
+    shift(null);
+    show("");
+  }
+  return (
+    <>
+      <header>
+        <div className="wrap row">
+          <strong className="brand">
+            <span className="logo">
+              <Layers />
+            </span>
+            Studydeck
+          </strong>
+          <span className="code">SWE131</span>
+          <span className={"saved " + (error ? "err" : "")}>
+            <HardDrive />
+            {error ? "Unable to save" : "Saved locally"}
+          </span>
+          <button className="person" onClick={() => show("Profiles")}>
+            <b>{person[0].toUpperCase()}</b>
+            <span>{person}</span>
+            <ChevronDown />
+          </button>
+        </div>
+      </header>
+      <main className="wrap">
+        <div className="hero row">
+          <div>
+            <div className="label">EXAM PRACTICE</div>
+            <h1>Software Requirements Analysis</h1>
+            <p>
+              {items.length} questions <span>·</span> 7 exam papers{" "}
+              <span>·</span> 8 lecture files
+            </p>
+          </div>
+          <Books />
+        </div>
+        <nav>
+          {tabs.map((t) => (
+            <button
+              key={t}
+              className={tab === t ? "active" : ""}
+              onClick={() => select(t)}
+            >
+              {t === tabs[0] ? (
+                <Layers />
+              ) : t === "Bookmarks" ? (
+                <Bookmark />
+              ) : null}
+              {t}
+              {t === "Bookmarks" &&
+              Object.values(r).filter((v) => v.star).length > 0
+                ? " (" + Object.values(r).filter((v) => v.star).length + ")"
+                : ""}
+            </button>
+          ))}
+        </nav>
+        {ready && size > 0 ? (
+          <div className="layout">
+            <article ref={card}>
+              <div className="row top">
+                <strong className="num">
+                  Question {i + 1} <span>of {size}</span>
+                </strong>
+                <span className="kind">{x.kind}</span>
+                <button
+                  className={"star " + (a.star ? "marked" : "")}
+                  aria-label={a.star ? "Remove bookmark" : "Bookmark question"}
+                  title={a.star ? "Remove bookmark" : "Bookmark question"}
+                  onClick={() => update({ star: !a.star })}
+                >
+                  <Bookmark fill={a.star ? "currentColor" : "none"} />
+                </button>
+              </div>
+              <h2>{x.q}</h2>
+              <div className="source">
+                <FileText />
+                {info[0] === "Essays"
+                  ? "Essay bank"
+                  : info[0] + " (" + info[2] + ")"}{" "}
+                · {info[1]} · Q{x.num} · PDF p. {x.page}
+              </div>
+              {x.options ? (
+                <div className="choices">
+                  {x.options.map((opt, j) => {
+                    const letter = "ABCD"[j],
+                      chosen = a.value === letter;
+                    return (
+                      <button
+                        key={letter}
+                        aria-pressed={chosen}
+                        disabled={a.checked}
+                        className={
+                          "choice " +
+                          (chosen ? "chosen " : "") +
+                          (a.checked && graded
+                            ? x.answer === letter
+                              ? "right"
+                              : chosen
+                                ? "wrong"
+                                : ""
+                            : "")
+                        }
+                        onClick={() => update({ value: letter })}
+                      >
+                        <b>{letter}</b>
+                        {opt}
+                        {a.checked && x.answer === letter ? (
+                          <Check />
+                        ) : chosen && state === "wrong" ? (
+                          <X />
+                        ) : (
+                          <i />
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+              ) : (
+                <>
+                  {x.kind === "Diagram" && (
+                    <Sketch
+                      key={x.id}
+                      lines={a.lines || []}
+                      save={(lines) => update({ lines, checked: false })}
+                    />
+                  )}
+                  <textarea
+                    aria-label="Your response"
+                    rows={x.kind === "Scientific term" ? 3 : 6}
+                    value={a.value || ""}
+                    placeholder={
+                      x.kind === "Scientific term"
+                        ? "Write the scientific term…"
+                        : x.kind === "Diagram"
+                          ? "Add notes or describe your diagram…"
+                          : "Write your answer…"
+                    }
+                    onChange={(e) =>
+                      update({ value: e.target.value, checked: false })
+                    }
+                  />
+                </>
+              )}
+              {a.checked && (
+                <section className={"feedback " + state} role="status">
+                  <strong>
+                    {graded
+                      ? state === "right"
+                        ? "Correct!"
+                        : "Correct answer · " +
+                          x.answer +
+                          " — " +
+                          x.options["ABCD".indexOf(x.answer)]
+                      : x.solution ||
+                        (!x.ref || x.answer === "?"
+                          ? "No confirmed answer"
+                          : "Self-review")}
+                  </strong>
+                  <p>{x.why}</p>
+                  {x.ref && (
+                    <small>
+                      <BookOpen />
+                      {x.ref}
+                    </small>
+                  )}
+                  {!graded && <small>Excluded from automatic scoring</small>}
+                  <button
+                    onClick={() =>
+                      update({
+                        checked: false,
+                        value: x.options ? "" : a.value,
+                      })
+                    }
+                  >
+                    <RotateCcw />
+                    Try again
+                  </button>
+                </section>
+              )}
+              <div className="actions row">
+                <button disabled={!i} onClick={() => go(i - 1)}>
+                  <ArrowLeft />
+                  Previous
+                </button>
+                {!a.checked && (
+                  <button
+                    className="skip"
+                    onClick={() => (i + 1 < size ? go(i + 1) : show("Results"))}
+                  >
+                    {i + 1 < size ? "Skip" : "Results"}
+                  </button>
+                )}
+                <button
+                  className="primary"
+                  disabled={!a.checked && !!x.options && !has(a)}
+                  onClick={() =>
+                    !a.checked
+                      ? update({ checked: true })
+                      : i + 1 < size
+                        ? go(i + 1)
+                        : show("Results")
+                  }
+                >
+                  {a.checked
+                    ? i + 1 < size
+                      ? "Next question"
+                      : "Results"
+                    : graded
+                      ? "Check answer"
+                      : "Review notes"}
+                  <ArrowRight />
+                </button>
+              </div>
+            </article>
+            <aside>
+              <div className="row">
+                <h3>Your progress</h3>
+                <strong className="pct">{pct}%</strong>
+              </div>
+              <div className="bar">
+                <div style={{ width: pct + "%" }} />
+              </div>
+              <div className="row progress">
+                <span>
+                  {done} of {size} reviewed
+                </span>
+                <button onClick={() => show("Results")}>Results</button>
+              </div>
+              <div className="stats row">
+                <span>
+                  <CheckCircle2 />
+                  {good} correct
+                </span>
+                <span>
+                  <XCircle />
+                  {bad} incorrect
+                </span>
+              </div>
+              <div className="row">
+                <h3>Questions</h3>
+                <div className="arrows row">
+                  <button
+                    aria-label="Earlier questions"
+                    disabled={!start}
+                    onClick={() => shift(start - 20)}
+                  >
+                    <ChevronLeft />
+                  </button>
+                  <button
+                    aria-label="Later questions"
+                    disabled={start + 20 >= size}
+                    onClick={() => shift(start + 20)}
+                  >
+                    <ChevronRight />
+                  </button>
+                </div>
+              </div>
+              {tab !== "Bookmarks" && (
+                <select
+                  aria-label="Choose paper"
+                  value={paper}
+                  onChange={(e) => select(tab, e.target.value)}
+                >
+                  <option value="">
+                    All {tab === "Essays" ? "sections" : "papers"}
+                  </option>
+                  {[...new Set(pool.map((q) => q.paper))].map((c) => (
+                    <option key={c} value={c}>
+                      {papers[c][0]} · {papers[c][1]}
+                    </option>
+                  ))}
+                </select>
+              )}
+              <div className="grid">
+                {list.slice(start, start + 20).map((q, j) => (
+                  <button
+                    key={q.id}
+                    title={q.q}
+                    aria-current={i === start + j ? "step" : undefined}
+                    className={status(q, r[q.id])}
+                    onClick={() => go(start + j)}
+                  >
+                    {start + j + 1}
+                    {r[q.id]?.star && <em />}
+                  </button>
+                ))}
+              </div>
+              <button className="restart" onClick={reset}>
+                <RotateCcw />
+                Reset progress
+              </button>
+            </aside>
+          </div>
+        ) : ready ? (
+          <article className="empty">
+            <Bookmark />
+            <h3>No bookmarks yet</h3>
+            <p>Use the bookmark on a question to save it here.</p>
+            <button className="primary" onClick={() => select(tabs[0])}>
+              All questions
+            </button>
+          </article>
+        ) : (
+          <p>Opening your questions…</p>
+        )}
+        <footer>
+          Progress stays in this browser on this device. Switch profiles to
+          share a device.
+        </footer>
+      </main>
+      {modal && (
+        <dialog ref={dialog} onCancel={() => show("")}>
+          <div className="row">
+            <h3>{modal}</h3>
+            <button
+              className="close"
+              aria-label="Close"
+              onClick={() => show("")}
+            >
+              <X />
+            </button>
+          </div>
+          {modal === "Profiles" ? (
+            <>
+              <p>
+                Each profile has separate answers and bookmarks in this browser.
+              </p>
+              {Object.keys(people).map((n) => (
+                <button key={n} className="profile" onClick={() => switchTo(n)}>
+                  <UserRound />
+                  {n}
+                  {n === person && <Check />}
+                </button>
+              ))}
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  switchTo(e.target.elements.student.value.trim());
+                }}
+              >
+                <input
+                  name="student"
+                  required
+                  maxLength="24"
+                  placeholder="New profile name"
+                  aria-label="New profile name"
+                />
+                <button className="primary">Add profile</button>
+              </form>
+            </>
+          ) : (
+            <>
+              <p>
+                {good} correct · {bad} incorrect · {done - good - bad}{" "}
+                self-reviewed
+              </p>
+              <h2>
+                {good + bad
+                  ? Math.round((good * 100) / (good + bad)) + "% accuracy"
+                  : "No scored answers yet"}
+              </h2>
+              <p>
+                Only checked multiple-choice answers supported by the slides
+                count toward accuracy.
+              </p>
+              {["wrong", "unfinished"].map((v, j) => {
+                const idx = list.findIndex((q) =>
+                  j ? !r[q.id]?.checked : status(q, r[q.id]) === v,
+                );
+                return (
+                  idx >= 0 && (
+                    <button key={v} className="profile" onClick={() => go(idx)}>
+                      {j ? "Continue unfinished questions" : "Review mistakes"}
+                      <ArrowRight />
+                    </button>
+                  )
+                );
+              })}
+              <button onClick={reset}>
+                <RotateCcw />
+                Reset progress
+              </button>
+            </>
+          )}
+        </dialog>
+      )}
+    </>
+  );
+}

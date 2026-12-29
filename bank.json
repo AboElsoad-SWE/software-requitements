@@ -1,0 +1,4224 @@
+{
+  "papers": {
+    "26F": [
+      2026,
+      "Final · Model 2",
+      "2025/26"
+    ],
+    "26M": [
+      2025,
+      "Fall midterm · Model 1",
+      "2025/26"
+    ],
+    "26B": [
+      2025,
+      "Fall midterm · Model 2",
+      "2025/26"
+    ],
+    "25F": [
+      2025,
+      "Final · Model 1 · Q1–30 only",
+      "2024/25"
+    ],
+    "25B": [
+      2025,
+      "Spring midterm · Model 2",
+      "2024/25"
+    ],
+    "25M": [
+      2024,
+      "Fall midterm · Model 1",
+      "2024/25"
+    ],
+    "23F": [
+      2023,
+      "Final · Model 1",
+      "2022/23"
+    ],
+    "DEF": [
+      "Essays",
+      "Definitions",
+      "Undated"
+    ],
+    "DIA": [
+      "Essays",
+      "Diagrams",
+      "Undated"
+    ],
+    "LST": [
+      "Essays",
+      "Lists",
+      "Undated"
+    ]
+  },
+  "items": [
+    {
+      "id": "26F1",
+      "paper": "26F",
+      "num": "1",
+      "page": 24,
+      "q": "A use case diagram is a type of …",
+      "kind": "Multiple choice",
+      "topic": "umltype",
+      "ref": "SRA_09 · slide 6",
+      "why": "The UML tree places use cases under behavior diagrams. They show how actors interact with the system.",
+      "options": [
+        "structural diagram",
+        "behavioral diagram",
+        "interaction diagram",
+        "static diagram"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F2",
+      "paper": "26F",
+      "num": "2",
+      "page": 24,
+      "q": "Customers, Suppliers, and Investors are considered to be … Stakeholders.",
+      "kind": "Multiple choice",
+      "topic": "external",
+      "ref": "SRA_03 · slide 4",
+      "why": "Customers, suppliers and investors appear outside the company in the external stakeholders column.",
+      "options": [
+        "Passive",
+        "Active",
+        "Internal",
+        "External"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "26F3",
+      "paper": "26F",
+      "num": "3",
+      "page": 24,
+      "q": "The … engineering focuses on a family of systems.",
+      "kind": "Multiple choice",
+      "topic": "family",
+      "ref": "SRA_02 · slide 7",
+      "why": "Domain engineering focuses on a family of systems. Application engineering focuses on one system.",
+      "options": [
+        "Application",
+        "Project",
+        "Module",
+        "Domain"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "26F4",
+      "paper": "26F",
+      "num": "4",
+      "page": 24,
+      "q": "The participants in Focus group elicitation technique are …",
+      "kind": "Multiple choice",
+      "topic": "focus",
+      "ref": "SRA_03 · slide 14",
+      "why": "The focus group includes subject matter experts. A moderator manages the discussion and reports findings to stakeholders.",
+      "options": [
+        "Experts",
+        "Observers",
+        "Stakeholders",
+        "Moderators"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26F5",
+      "paper": "26F",
+      "num": "5",
+      "page": 24,
+      "q": "Requirements change management process involves … Stages.",
+      "kind": "Multiple choice",
+      "topic": "change",
+      "ref": "SRA_07 · slide 10",
+      "why": "The three stages are problem analysis and change specification, change analysis and costing, and change implementation.",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F6",
+      "paper": "26F",
+      "num": "6",
+      "page": 24,
+      "q": "… use the requirement document to develop validation tests for the system.",
+      "kind": "Multiple choice",
+      "topic": "test",
+      "ref": "SRA_05 · slide 24",
+      "why": "System test engineers use the document to develop validation tests.",
+      "options": [
+        "System managers",
+        "System customers",
+        "System engineers",
+        "System test engineers"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "26F7",
+      "paper": "26F",
+      "num": "7",
+      "page": 25,
+      "q": "The user of the system, which means a human user, a machine, or even another system is called …",
+      "kind": "Multiple choice",
+      "topic": "actor",
+      "ref": "SRA_09 · slide 8",
+      "why": "An actor can be a human, a machine or another system that uses the modeled system.",
+      "options": [
+        "Actor",
+        "Use Case",
+        "Interface",
+        "State"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26F8",
+      "paper": "26F",
+      "num": "8",
+      "page": 25,
+      "q": "The physical form of a Requirements Traceability is a/an …",
+      "kind": "Multiple choice",
+      "topic": "matrix",
+      "ref": "SRA_06 · slide 10",
+      "why": "A requirements traceability matrix (RTM) is a table linking requirements to business needs, other requirements or deliverables.",
+      "options": [
+        "equation",
+        "vector",
+        "matrix",
+        "diagram"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26F9",
+      "paper": "26F",
+      "num": "9",
+      "page": 25,
+      "q": "Services of the systems are considered as … Requirements.",
+      "kind": "Multiple choice",
+      "topic": "func",
+      "ref": "SRA_04 · slide 13",
+      "why": "Functional requirements state the services the system provides and how it reacts to inputs or situations.",
+      "options": [
+        "Structured",
+        "Functional",
+        "Non-functional",
+        "Non-structured"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F10",
+      "paper": "26F",
+      "num": "10",
+      "page": 25,
+      "q": "The private attributes or operations in a class is denoted by …",
+      "kind": "Multiple choice",
+      "topic": "private",
+      "ref": "SRA_09 · slide 23",
+      "why": "A minus sign marks private access. A plus marks public, # protected and ~ package access.",
+      "options": [
+        "\"+\"",
+        "\"*\"",
+        "\"-\"",
+        "\"/\""
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26F11",
+      "paper": "26F",
+      "num": "11",
+      "page": 25,
+      "q": "The process of verifying why certain features were included to the system is called … traceability.",
+      "kind": "Multiple choice",
+      "topic": "back",
+      "ref": "SRA_06 · slide 8",
+      "why": "Backward tracing asks why a feature was included. Forward tracing follows a requirement to its deliverables.",
+      "options": [
+        "full",
+        "forward",
+        "backward",
+        "end-to-end"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26F12",
+      "paper": "26F",
+      "num": "12",
+      "page": 25,
+      "q": "Workshops and experiments are considered to be … Activities.",
+      "kind": "Multiple choice",
+      "topic": "planned",
+      "ref": "SRA_03 · slide 3",
+      "why": "Workshops and experiments are listed as planned elicitation activities. Unplanned activities happen without prior notice.",
+      "options": [
+        "Planned",
+        "Unplanned",
+        "Directed",
+        "Undirected"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26F13",
+      "paper": "26F",
+      "num": "13",
+      "page": 26,
+      "q": "The elicitation technique that gives a visual representation of the product is …",
+      "kind": "Multiple choice",
+      "topic": "proto",
+      "ref": "SRA_04 · slide 9",
+      "why": "Prototyping gives stakeholders a visual representation of the product so they can give early feedback.",
+      "options": [
+        "Interview",
+        "Focus group",
+        "Brainstorming",
+        "Prototyping"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "26F14",
+      "paper": "26F",
+      "num": "14",
+      "page": 26,
+      "q": "… is a kind of message in the sequence diagram that represents an invocation of operation of target lifeline.",
+      "kind": "Multiple choice",
+      "topic": "call",
+      "ref": "SRA_09 · slide 18",
+      "why": "A call message invokes an operation on the target lifeline. A return message carries a reply.",
+      "options": [
+        "Return message",
+        "Call message",
+        "Send message",
+        "Receive message"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F15",
+      "paper": "26F",
+      "num": "15",
+      "page": 26,
+      "q": "The goal of … is to provide better quality and consistency of product development.",
+      "kind": "Multiple choice",
+      "topic": "goal",
+      "ref": "SRA_06 · slide 3",
+      "why": "Traceability links documentation or code to its origin to maintain quality and consistency through development.",
+      "options": [
+        "Usability",
+        "Traceability",
+        "Accessibility",
+        "Flexibility"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F16",
+      "paper": "26F",
+      "num": "16",
+      "page": 26,
+      "q": "The requirements document should include …",
+      "kind": "Multiple choice",
+      "topic": "srs",
+      "ref": "SRA_05 · slide 22",
+      "why": "The software requirements specification (SRS) states what developers should implement and can include both user and detailed system requirements.",
+      "options": [
+        "User requirements",
+        "System requirements",
+        "a and b",
+        "None"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26F17",
+      "paper": "26F",
+      "num": "17",
+      "page": 26,
+      "q": "A static Object diagram is an instance of …",
+      "kind": "Multiple choice",
+      "topic": "object",
+      "ref": "SRA_09 · slide 36",
+      "why": "A static object diagram shows instances and their values at one point in time. It is an instance of a class diagram.",
+      "options": [
+        "Sequence diagram",
+        "Class diagram",
+        "Activity diagram",
+        "Use case diagram"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F18",
+      "paper": "26F",
+      "num": "18",
+      "page": 26,
+      "q": "The first step for gathering agile requirements is to …",
+      "kind": "Multiple choice",
+      "topic": "shared",
+      "ref": "SRA_08 · slide 18",
+      "why": "Gathering agile requirements starts by determining a shared goal with the project stakeholders.",
+      "options": [
+        "determine a shared goal",
+        "improve requirements",
+        "finalize requirements",
+        "test requirements"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26F19",
+      "paper": "26F",
+      "num": "19",
+      "page": 27,
+      "q": "The set of common and variable requirements for all products in the product line are gathered in the phase of …",
+      "kind": "Multiple choice",
+      "topic": "common",
+      "ref": "SRA_02 · slide 12",
+      "why": "Domain engineering gathers requirements shared across the product line and those that vary by product.",
+      "options": [
+        "Product management",
+        "Domain engineering",
+        "Product engineering",
+        "Domain management"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F20",
+      "paper": "26F",
+      "num": "20",
+      "page": 27,
+      "q": "Task needs to complete over a short time is called as …",
+      "kind": "Multiple choice",
+      "topic": "sprint",
+      "ref": "SRA_08 · slide 15",
+      "why": "The team chooses tasks for a short period of work called a sprint.",
+      "options": [
+        "model",
+        "sprint",
+        "job",
+        "process"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F21",
+      "paper": "26F",
+      "num": "21",
+      "page": 27,
+      "q": "Because requirements should be testable, so developing tests from the user requirements must be generated … code is written.",
+      "kind": "Multiple choice",
+      "topic": "before",
+      "ref": "SRA_07 · slide 6",
+      "why": "Test-driven development involves creating tests from user requirements before writing any code.",
+      "options": [
+        "after",
+        "before",
+        "with",
+        "as soon as"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F22",
+      "paper": "26F",
+      "num": "22",
+      "page": 27,
+      "q": "To permit traceability, each requirement must be … so that you can refer to it unambiguously through the project.",
+      "kind": "Multiple choice",
+      "topic": "unique",
+      "ref": "SRA_06 · slide 21",
+      "why": "Unique labels let the team refer to each requirement unambiguously throughout the project.",
+      "options": [
+        "uniquely labeled",
+        "updated",
+        "managed",
+        "changed"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26F23",
+      "paper": "26F",
+      "num": "23",
+      "page": 27,
+      "q": "In activity diagram, to split a single activity flow into two concurrent activities we must use …",
+      "kind": "Multiple choice",
+      "topic": "fork",
+      "ref": "SRA_09 · slide 12",
+      "why": "A fork splits one flow into concurrent activities. A join brings concurrent flows back together.",
+      "options": [
+        "Joint symbol",
+        "Fork symbol",
+        "Decision symbol",
+        "Activity symbol"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F24",
+      "paper": "26F",
+      "num": "24",
+      "page": 27,
+      "q": "The process of checking that requirements define the system that the customer really wants is called requirements …",
+      "kind": "Multiple choice",
+      "topic": "validation",
+      "ref": "SRA_07 · slide 3",
+      "why": "Requirements validation checks whether the requirements define the system the customer really wants.",
+      "options": [
+        "Elicitation",
+        "Specification",
+        "Validation",
+        "Evaluation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26F25",
+      "paper": "26F",
+      "num": "25",
+      "page": 28,
+      "q": "All about obtaining information from stakeholders is called requirements …",
+      "kind": "Multiple choice",
+      "topic": "elicit",
+      "ref": "SRA_03 · slide 3",
+      "why": "Requirements elicitation means gathering information from stakeholders to understand their requirements.",
+      "options": [
+        "Evaluation",
+        "Documentation",
+        "Elicitation",
+        "Validation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26F26",
+      "paper": "26F",
+      "num": "26",
+      "page": 28,
+      "q": "The requirements are analyzed systematically by a team of … who check for errors and inconsistencies.",
+      "kind": "Multiple choice",
+      "topic": "review",
+      "ref": "SRA_07 · slide 6",
+      "why": "Reviewers systematically examine requirements for errors and inconsistencies.",
+      "options": [
+        "Customers",
+        "Stakeholders",
+        "Engineers",
+        "Reviewers"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "26F27",
+      "paper": "26F",
+      "num": "27",
+      "page": 28,
+      "q": "Structured Natural Language is used for writing …",
+      "kind": "Multiple choice",
+      "topic": "structured",
+      "ref": "SRA_05 · slide 16",
+      "why": "Structured natural language uses standard forms or templates to specify system requirements.",
+      "options": [
+        "User requirements",
+        "System requirements",
+        "a and b",
+        "None"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F28",
+      "paper": "26F",
+      "num": "28",
+      "page": 28,
+      "q": "The user requirements for a system should describe …",
+      "kind": "Multiple choice",
+      "topic": "user",
+      "ref": "SRA_05 · slide 10",
+      "why": "User requirements describe both functional and non-functional requirements in terms that system users understand.",
+      "options": [
+        "Functional requirements",
+        "Non-functional requirements",
+        "a and b",
+        "None"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26F29",
+      "paper": "26F",
+      "num": "29",
+      "page": 28,
+      "q": "Requirements traceability is a tool used in project management of software development projects to … the requirements.",
+      "kind": "Multiple choice",
+      "topic": "track",
+      "ref": "SRA_06 · slide 7",
+      "why": "Requirements traceability tracks requirements through development so components receive adequate testing and consistent quality.",
+      "options": [
+        "keep track",
+        "write down",
+        "elicitate",
+        "check validity"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26F30",
+      "paper": "26F",
+      "num": "30",
+      "page": 28,
+      "q": "If the interviewer is not having any particular format or any specific questions, then the interview is called …",
+      "kind": "Multiple choice",
+      "topic": "unstructured",
+      "ref": "SRA_03 · slide 7",
+      "why": "An unstructured interview has no particular format or fixed questions. A structured interview has predefined questions.",
+      "options": [
+        "Formal",
+        "Structured",
+        "Unstructured",
+        "Passive"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26F31",
+      "paper": "26F",
+      "num": "31",
+      "page": 29,
+      "q": "The expanded versions of the user requirements of a system is called … Requirements.",
+      "kind": "Multiple choice",
+      "topic": "expanded",
+      "ref": "SRA_05 · slide 11",
+      "why": "System requirements expand user requirements with details that engineers need to begin design.",
+      "options": [
+        "Functional",
+        "System",
+        "Non-functional",
+        "All of them"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F32",
+      "paper": "26F",
+      "num": "32",
+      "page": 29,
+      "q": "Traceability must provide assurance that stakeholder expectations have been met and that no unspecified features have been added to end results, this characteristic is called …",
+      "kind": "Multiple choice",
+      "topic": "audit",
+      "ref": "SRA_06 · slide 18",
+      "why": "Auditability provides assurance that stakeholder expectations were met and no unspecified features were added.",
+      "options": [
+        "Origin Points",
+        "Key Associations",
+        "Technical Specificity",
+        "Auditability"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "26F33",
+      "paper": "26F",
+      "num": "33",
+      "page": 29,
+      "q": "The time needed for an object to complete a task is represented in the sequence diagram by …",
+      "kind": "Multiple choice",
+      "topic": "activation",
+      "ref": "SRA_09 · slide 18",
+      "why": "The activation box represents the time an object needs to complete a task. A longer task has a longer box.",
+      "options": [
+        "Lifetime",
+        "Activation box",
+        "Call message",
+        "Return message"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F34",
+      "paper": "26F",
+      "num": "34",
+      "page": 29,
+      "q": "The process of developing abstract models of a system is called system …",
+      "kind": "Multiple choice",
+      "topic": "model",
+      "ref": "SRA_09 · slide 3",
+      "why": "System modeling develops abstract models that each represent a different view of the system.",
+      "options": [
+        "modeling",
+        "analysis",
+        "manipulation",
+        "definition"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26F35",
+      "paper": "26F",
+      "num": "35",
+      "page": 29,
+      "q": "The agile … is a project management philosophy that focuses on such software development that relies on feedback and incremental changes.",
+      "kind": "Multiple choice",
+      "topic": "method",
+      "ref": "SRA_08 · slide 8",
+      "why": "Agile methodology is a project management philosophy based on feedback and incremental changes.",
+      "options": [
+        "methodology",
+        "management",
+        "requirements",
+        "procedure"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26F36",
+      "paper": "26F",
+      "num": "36",
+      "page": 29,
+      "q": "UML stands for …",
+      "kind": "Multiple choice",
+      "topic": "uml",
+      "ref": "SRA_09 · slide 4",
+      "why": "UML expands to Unified Modeling Language, the standard language for modeling software systems.",
+      "options": [
+        "Uniform Modern Language",
+        "Unified Modeling Language",
+        "Unique Modeling Language",
+        "Unified Manipulation Language"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F37",
+      "paper": "26F",
+      "num": "37",
+      "page": 30,
+      "q": "In Component Diagram, the type of interface that describes functionality offered by the component is …",
+      "kind": "Multiple choice",
+      "topic": "provided",
+      "ref": "SRA_09 · slide 30",
+      "why": "A provided interface describes functionality a component offers. A required interface describes functionality it needs.",
+      "options": [
+        "Required",
+        "Received",
+        "Provided",
+        "Transmitted"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26F38",
+      "paper": "26F",
+      "num": "38",
+      "page": 30,
+      "q": "With an agile approach, you can fix errors in the middle of the process as you get … frequently.",
+      "kind": "Multiple choice",
+      "topic": "feedback",
+      "ref": "SRA_08 · slide 7",
+      "why": "Frequent feedback lets an agile team correct errors during development.",
+      "options": [
+        "feedback",
+        "visible",
+        "comments",
+        "evaluation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26F39",
+      "paper": "26F",
+      "num": "39",
+      "page": 30,
+      "q": "Application engineering consists of … primary phases.",
+      "kind": "Multiple choice",
+      "topic": "three",
+      "ref": "SRA_02 · slide 7",
+      "why": "The slide gives both application and domain engineering three primary phases — analysis, design and implementation.",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F40",
+      "paper": "26F",
+      "num": "40",
+      "page": 30,
+      "q": "The following are considered as advantages of Brainstorming sessions except that …",
+      "kind": "Multiple choice",
+      "topic": "duplicate",
+      "ref": "SRA_03 · slide 13",
+      "why": "Duplicate ideas are a drawback. Creative thinking, many ideas in a short time and equal participation are benefits.",
+      "options": [
+        "Creative thinking",
+        "Ideas duplications",
+        "Plenty of ideas in a short time",
+        "Equal participation promotion"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26F-2",
+      "paper": "26F",
+      "num": "2",
+      "page": 8,
+      "q": "List six different techniques for discovering and eliciting software requirements.",
+      "kind": "List",
+      "topic": "tech",
+      "ref": "SRA_03 · slides 7–16 / SRA_04 · slides 5–12",
+      "why": "Interviews, brainstorming, focus groups, observation, prototyping and requirements workshops are the six techniques covered across SRA_03 and SRA_04."
+    },
+    {
+      "id": "26F-3a",
+      "paper": "26F",
+      "num": "3a",
+      "page": 9,
+      "q": "The model that focuses on an iterative and incremental approach to software development.",
+      "kind": "Scientific term",
+      "topic": "agile",
+      "ref": "SRA_08 · slide 4",
+      "why": "The agile model develops software iteratively and incrementally. Waterfall proceeds sequentially.",
+      "solution": "Agile model"
+    },
+    {
+      "id": "26F-3b",
+      "paper": "26F",
+      "num": "3b",
+      "page": 9,
+      "q": "The graphic representations of the workflow of activities and step-by- step actions with support for selection, repetition, and concurrency in a system.",
+      "kind": "Scientific term",
+      "topic": "activity",
+      "ref": "SRA_09 · slide 10",
+      "why": "Activity diagrams represent workflows and step-by-step actions, including selection, repetition and concurrency.",
+      "solution": "Activity diagram"
+    },
+    {
+      "id": "26F-3c",
+      "paper": "26F",
+      "num": "3c",
+      "page": 9,
+      "q": "A type of interaction diagrams that describes how and in what order a group of objects works together.",
+      "kind": "Scientific term",
+      "topic": "sequence",
+      "ref": "SRA_09 · slide 16",
+      "why": "A sequence diagram shows how objects work together and in what order.",
+      "solution": "Sequence diagram"
+    },
+    {
+      "id": "26F-3d",
+      "paper": "26F",
+      "num": "3d",
+      "page": 9,
+      "q": "A type of static structure diagram, that describes the structure of a system by showing the system’s classes, their attributes, operations, and the relationships among objects.",
+      "kind": "Scientific term",
+      "topic": "class",
+      "ref": "SRA_09 · slide 20",
+      "why": "A class diagram shows static structure through classes, attributes, operations and relationships.",
+      "solution": "Class diagram"
+    },
+    {
+      "id": "26F-3e",
+      "paper": "26F",
+      "num": "3e",
+      "page": 9,
+      "q": "The process of identifying domains, bounding them, and discovering commonalities and variabilities among the systems in the domain.",
+      "kind": "Scientific term",
+      "topic": "bound",
+      "ref": "SRA_02 · slide 4",
+      "why": "Domain analysis identifies and bounds domains and finds commonalities and variations among their systems.",
+      "solution": "Domain analysis"
+    },
+    {
+      "id": "26F-3f",
+      "paper": "26F",
+      "num": "3f",
+      "page": 9,
+      "q": "The process of writing down the user and system software requirements in a requirements document.",
+      "kind": "Scientific term",
+      "topic": "spec",
+      "ref": "SRA_05 · slide 9",
+      "why": "Requirements specification is the process of recording user and system requirements in a requirements document.",
+      "solution": "Requirements specification"
+    },
+    {
+      "id": "26F-3g",
+      "paper": "26F",
+      "num": "3g",
+      "page": 9,
+      "q": "The tool used in project management of software development projects to keep track of requirements and make sure all components have similar quality and adequate testing.",
+      "kind": "Scientific term",
+      "topic": "track",
+      "ref": "SRA_06 · slide 7",
+      "why": "Requirements traceability tracks requirements through development so components receive adequate testing and consistent quality.",
+      "solution": "Requirements traceability"
+    },
+    {
+      "id": "26F-3h",
+      "paper": "26F",
+      "num": "3h",
+      "page": 9,
+      "q": "The process of checking that the software requirements in the document reflect the real needs of system users.",
+      "kind": "Scientific term",
+      "topic": "valid",
+      "ref": "SRA_07 · slide 4",
+      "why": "Validity checks specifically compare documented requirements with the real needs of users.",
+      "solution": "Validity checks"
+    },
+    {
+      "id": "26F-4a",
+      "paper": "26F",
+      "num": "4a",
+      "page": 9,
+      "q": "What are the functions of a use case diagram?",
+      "kind": "Written",
+      "topic": "case",
+      "ref": "SRA_09 · slide 7",
+      "why": "Use case diagrams describe functional requirements, how actors interact at the system boundary and how the system responds."
+    },
+    {
+      "id": "26F-4b",
+      "paper": "26F",
+      "num": "4b",
+      "page": 9,
+      "q": "Draw a simple software use case diagram to determine the functions.",
+      "kind": "Diagram",
+      "topic": "drawU",
+      "ref": "SRA_09 · slides 7–9",
+      "why": "Place actors outside the system boundary and use cases inside it. Connect actors to the functions they use. Check that the interactions and system responses are clear."
+    },
+    {
+      "id": "26M1",
+      "paper": "26M",
+      "num": "1",
+      "page": 49,
+      "q": "… engineering focuses on a single system.",
+      "kind": "Multiple choice",
+      "topic": "family",
+      "ref": "SRA_02 · slide 7",
+      "why": "Domain engineering focuses on a family of systems. Application engineering focuses on one system.",
+      "options": [
+        "Domain",
+        "Application",
+        "Project",
+        "Module"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26M2",
+      "paper": "26M",
+      "num": "2",
+      "page": 50,
+      "q": "The set of common and variable requirements for all products in the product line are gathered in the phase of …",
+      "kind": "Multiple choice",
+      "topic": "common",
+      "ref": "SRA_02 · slide 12",
+      "why": "Domain engineering gathers requirements shared across the product line and those that vary by product.",
+      "options": [
+        "Product management",
+        "Product engineering",
+        "Domain engineering",
+        "Domain management"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26M3",
+      "paper": "26M",
+      "num": "3",
+      "page": 50,
+      "q": "All about obtaining information from stakeholders is called requirements …",
+      "kind": "Multiple choice",
+      "topic": "elicit",
+      "ref": "SRA_03 · slide 3",
+      "why": "Requirements elicitation means gathering information from stakeholders to understand their requirements.",
+      "options": [
+        "Elicitation",
+        "Evaluation",
+        "Documentation",
+        "Validation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26M4",
+      "paper": "26M",
+      "num": "4",
+      "page": 50,
+      "q": "Owners and employees are considered to be … Stakeholders.",
+      "kind": "Multiple choice",
+      "topic": "internal",
+      "ref": "SRA_03 · slide 4",
+      "why": "The stakeholder chart places owners and employees inside the company.",
+      "options": [
+        "Passive",
+        "Active",
+        "Internal",
+        "External"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26M5",
+      "paper": "26M",
+      "num": "5",
+      "page": 50,
+      "q": "The requirement document is used by the system … to understand what system is to be developed.",
+      "kind": "Multiple choice",
+      "topic": "engineer",
+      "ref": "SRA_05 · slide 24",
+      "why": "System engineers read the requirements to understand which system they must develop.",
+      "options": [
+        "Manager",
+        "User",
+        "Test engineer",
+        "Engineer"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "26M6",
+      "paper": "26M",
+      "num": "6",
+      "page": 50,
+      "q": "The system requirements should describe the …",
+      "kind": "Multiple choice",
+      "topic": "externalB",
+      "ref": "SRA_05 · slide 11",
+      "why": "System requirements describe external behavior and operational constraints. Design and implementation are outside that description.",
+      "options": [
+        "External behavior",
+        "Operational constraints",
+        "a & b",
+        "None of them"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26M7",
+      "paper": "26M",
+      "num": "7",
+      "page": 50,
+      "q": "The process of verifying why certain features were included to the system is called … traceability.",
+      "kind": "Multiple choice",
+      "topic": "back",
+      "ref": "SRA_06 · slide 8",
+      "why": "Backward tracing asks why a feature was included. Forward tracing follows a requirement to its deliverables.",
+      "options": [
+        "forward",
+        "backward",
+        "full",
+        "end-to-end"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26M8",
+      "paper": "26M",
+      "num": "8",
+      "page": 51,
+      "q": "Requirement … is a tool used in project management of software development projects to keep track of the requirements.",
+      "kind": "Multiple choice",
+      "topic": "track",
+      "ref": "SRA_06 · slide 7",
+      "why": "Requirements traceability tracks requirements through development so components receive adequate testing and consistent quality.",
+      "options": [
+        "Traceability",
+        "Specification",
+        "Flexibility",
+        "Validation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26M9",
+      "paper": "26M",
+      "num": "9",
+      "page": 51,
+      "q": "Workshops and experiments are considered to be … Activities.",
+      "kind": "Multiple choice",
+      "topic": "planned",
+      "ref": "SRA_03 · slide 3",
+      "why": "Workshops and experiments are listed as planned elicitation activities. Unplanned activities happen without prior notice.",
+      "options": [
+        "Planned",
+        "Unplanned",
+        "Directed",
+        "Undirected"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26M10",
+      "paper": "26M",
+      "num": "10",
+      "page": 51,
+      "q": "The participants in Observation elicitation technique are …",
+      "kind": "Multiple choice",
+      "topic": "observe",
+      "ref": "SRA_04 · slides 5–7",
+      "why": "The slides distinguish the observer who records work from the participants doing it. They mention stakeholders but do not assign participants a single option here.",
+      "options": [
+        "Experts",
+        "Observers",
+        "Stakeholders",
+        "Moderators"
+      ],
+      "answer": "?"
+    },
+    {
+      "id": "26B1",
+      "paper": "26B",
+      "num": "1",
+      "page": 56,
+      "q": "The requirement document is used by the system … to understand what system is to be developed.",
+      "kind": "Multiple choice",
+      "topic": "engineer",
+      "ref": "SRA_05 · slide 24",
+      "why": "System engineers read the requirements to understand which system they must develop.",
+      "options": [
+        "Manager",
+        "User",
+        "Test engineer",
+        "Engineer"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "26B2",
+      "paper": "26B",
+      "num": "2",
+      "page": 56,
+      "q": "The system requirements should describe the …",
+      "kind": "Multiple choice",
+      "topic": "externalB",
+      "ref": "SRA_05 · slide 11",
+      "why": "System requirements describe external behavior and operational constraints. Design and implementation are outside that description.",
+      "options": [
+        "External behavior",
+        "Operational constraints",
+        "a & b",
+        "None of them"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26B3",
+      "paper": "26B",
+      "num": "3",
+      "page": 56,
+      "q": "The process of verifying why certain features were included to the system is called … traceability.",
+      "kind": "Multiple choice",
+      "topic": "back",
+      "ref": "SRA_06 · slide 8",
+      "why": "Backward tracing asks why a feature was included. Forward tracing follows a requirement to its deliverables.",
+      "options": [
+        "forward",
+        "backward",
+        "full",
+        "end-to-end"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26B4",
+      "paper": "26B",
+      "num": "4",
+      "page": 56,
+      "q": "Requirement … is a tool used in project management of software development projects to keep track of the requirements.",
+      "kind": "Multiple choice",
+      "topic": "track",
+      "ref": "SRA_06 · slide 7",
+      "why": "Requirements traceability tracks requirements through development so components receive adequate testing and consistent quality.",
+      "options": [
+        "Traceability",
+        "Specification",
+        "Flexibility",
+        "Validation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26B5",
+      "paper": "26B",
+      "num": "5",
+      "page": 56,
+      "q": "Workshops and experiments are considered to be … Activities.",
+      "kind": "Multiple choice",
+      "topic": "planned",
+      "ref": "SRA_03 · slide 3",
+      "why": "Workshops and experiments are listed as planned elicitation activities. Unplanned activities happen without prior notice.",
+      "options": [
+        "Planned",
+        "Unplanned",
+        "Directed",
+        "Undirected"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26B6",
+      "paper": "26B",
+      "num": "6",
+      "page": 56,
+      "q": "The participants in Observation elicitation technique are …",
+      "kind": "Multiple choice",
+      "topic": "observe",
+      "ref": "SRA_04 · slides 5–7",
+      "why": "The slides distinguish the observer who records work from the participants doing it. They mention stakeholders but do not assign participants a single option here.",
+      "options": [
+        "Experts",
+        "Observers",
+        "Stakeholders",
+        "Moderators"
+      ],
+      "answer": "?"
+    },
+    {
+      "id": "26B7",
+      "paper": "26B",
+      "num": "7",
+      "page": 56,
+      "q": "… engineering focuses on a single system.",
+      "kind": "Multiple choice",
+      "topic": "family",
+      "ref": "SRA_02 · slide 7",
+      "why": "Domain engineering focuses on a family of systems. Application engineering focuses on one system.",
+      "options": [
+        "Domain",
+        "Application",
+        "Project",
+        "Module"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "26B8",
+      "paper": "26B",
+      "num": "8",
+      "page": 56,
+      "q": "The set of common and variable requirements for all products in the product line are gathered in the phase of …",
+      "kind": "Multiple choice",
+      "topic": "common",
+      "ref": "SRA_02 · slide 12",
+      "why": "Domain engineering gathers requirements shared across the product line and those that vary by product.",
+      "options": [
+        "Product management",
+        "Product engineering",
+        "Domain engineering",
+        "Domain management"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "26B9",
+      "paper": "26B",
+      "num": "9",
+      "page": 56,
+      "q": "All about obtaining information from stakeholders is called requirements …",
+      "kind": "Multiple choice",
+      "topic": "elicit",
+      "ref": "SRA_03 · slide 3",
+      "why": "Requirements elicitation means gathering information from stakeholders to understand their requirements.",
+      "options": [
+        "Elicitation",
+        "Evaluation",
+        "Documentation",
+        "Validation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "26B10",
+      "paper": "26B",
+      "num": "10",
+      "page": 56,
+      "q": "Owners and employees are considered to be … Stakeholders.",
+      "kind": "Multiple choice",
+      "topic": "internal",
+      "ref": "SRA_03 · slide 4",
+      "why": "The stakeholder chart places owners and employees inside the company.",
+      "options": [
+        "Passive",
+        "Active",
+        "Internal",
+        "External"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25F1",
+      "paper": "25F",
+      "num": "1",
+      "page": 41,
+      "q": "The system requirements should describe the …",
+      "kind": "Multiple choice",
+      "topic": "externalB",
+      "ref": "SRA_05 · slide 11",
+      "why": "System requirements describe external behavior and operational constraints. Design and implementation are outside that description.",
+      "options": [
+        "External behavior of the system",
+        "Operational constraints.",
+        "System implementation",
+        "A and B"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "25F2",
+      "paper": "25F",
+      "num": "2",
+      "page": 41,
+      "q": "The first step for gathering agile requirements is to …",
+      "kind": "Multiple choice",
+      "topic": "shared",
+      "ref": "SRA_08 · slide 18",
+      "why": "Gathering agile requirements starts by determining a shared goal with the project stakeholders.",
+      "options": [
+        "determine a shared goal",
+        "narrow requirements",
+        "finalize requirements",
+        "test requirements"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25F3",
+      "paper": "25F",
+      "num": "3",
+      "page": 41,
+      "q": "Owners and employees are considered to be … Stakeholders.",
+      "kind": "Multiple choice",
+      "topic": "internal",
+      "ref": "SRA_03 · slide 4",
+      "why": "The stakeholder chart places owners and employees inside the company.",
+      "options": [
+        "Passive",
+        "Active",
+        "Internal",
+        "External"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25F4",
+      "paper": "25F",
+      "num": "4",
+      "page": 41,
+      "q": "… is a kind of messages in the sequence diagram that represents an invocation of operation of target lifeline.",
+      "kind": "Multiple choice",
+      "topic": "call",
+      "ref": "SRA_09 · slide 18",
+      "why": "A call message invokes an operation on the target lifeline. A return message carries a reply.",
+      "options": [
+        "Return message",
+        "Call message",
+        "Send message",
+        "Receive message"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25F5",
+      "paper": "25F",
+      "num": "5",
+      "page": 42,
+      "q": "Workshops and experiments are considered to be … Activities.",
+      "kind": "Multiple choice",
+      "topic": "planned",
+      "ref": "SRA_03 · slide 3",
+      "why": "Workshops and experiments are listed as planned elicitation activities. Unplanned activities happen without prior notice.",
+      "options": [
+        "Planned",
+        "Unplanned",
+        "Directed",
+        "Undirected"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25F6",
+      "paper": "25F",
+      "num": "6",
+      "page": 42,
+      "q": "… Language is expressive, intuitive, and universal.",
+      "kind": "Multiple choice",
+      "topic": "language",
+      "ref": "SRA_05 · slide 14",
+      "why": "Natural language is expressive, intuitive and universal, although it can be vague.",
+      "options": [
+        "Natural",
+        "Structured Natural",
+        "Unified Modeling",
+        "Programming"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25F7",
+      "paper": "25F",
+      "num": "7",
+      "page": 42,
+      "q": "Security and Usability are considered to be … Requirements.",
+      "kind": "Multiple choice",
+      "topic": "security",
+      "ref": "SRA_04 · slide 15",
+      "why": "The lecture discusses security as a possible non-functional constraint and explains that it can generate functional requirements. It does not explicitly classify both examples together.",
+      "options": [
+        "Structured",
+        "Functional",
+        "Non-functional",
+        "Non-structured"
+      ],
+      "answer": "?"
+    },
+    {
+      "id": "25F8",
+      "paper": "25F",
+      "num": "8",
+      "page": 42,
+      "q": "In Component Diagram, the type of interface that describes functionality offered by the component is …",
+      "kind": "Multiple choice",
+      "topic": "provided",
+      "ref": "SRA_09 · slide 30",
+      "why": "A provided interface describes functionality a component offers. A required interface describes functionality it needs.",
+      "options": [
+        "Required",
+        "Received",
+        "Provided",
+        "Transmitted"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25F9",
+      "paper": "25F",
+      "num": "9",
+      "page": 42,
+      "q": "The set of common and variable requirements for all products in the product line are gathered in the phase of …",
+      "kind": "Multiple choice",
+      "topic": "common",
+      "ref": "SRA_02 · slide 12",
+      "why": "Domain engineering gathers requirements shared across the product line and those that vary by product.",
+      "options": [
+        "Product management",
+        "Domain engineering",
+        "Product engineering",
+        "Domain management"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25F10",
+      "paper": "25F",
+      "num": "10",
+      "page": 42,
+      "q": "A use case diagram is a type of …",
+      "kind": "Multiple choice",
+      "topic": "umltype",
+      "ref": "SRA_09 · slide 6",
+      "why": "The UML tree places use cases under behavior diagrams. They show how actors interact with the system.",
+      "options": [
+        "structural diagram",
+        "behavioral diagram",
+        "interaction diagram",
+        "static diagram"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25F11",
+      "paper": "25F",
+      "num": "11",
+      "page": 43,
+      "q": "UML stands for …",
+      "kind": "Multiple choice",
+      "topic": "uml",
+      "ref": "SRA_09 · slide 4",
+      "why": "UML expands to Unified Modeling Language, the standard language for modeling software systems.",
+      "options": [
+        "Uniform Modern Language",
+        "Unified Modeling Language",
+        "Unique Modeling Language",
+        "Unified Manipulation Language"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25F12",
+      "paper": "25F",
+      "num": "12",
+      "page": 43,
+      "q": "An … Interview, the interviewees must be identified in advance.",
+      "kind": "Multiple choice",
+      "topic": "advance",
+      "ref": "SRA_03 · slide 8",
+      "why": "Identifying interviewees in advance is a general interview rule. The slide does not tie it to just one of the listed interview types.",
+      "options": [
+        "Formal",
+        "Structured",
+        "Unstructured",
+        "Passive"
+      ],
+      "answer": "?"
+    },
+    {
+      "id": "25F13",
+      "paper": "25F",
+      "num": "13",
+      "page": 43,
+      "q": "The process of verifying why certain features were included to the system is called … traceability.",
+      "kind": "Multiple choice",
+      "topic": "back",
+      "ref": "SRA_06 · slide 8",
+      "why": "Backward tracing asks why a feature was included. Forward tracing follows a requirement to its deliverables.",
+      "options": [
+        "full",
+        "forward",
+        "backward",
+        "end-to-end"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25F14",
+      "paper": "25F",
+      "num": "14",
+      "page": 43,
+      "q": "The agile … is a project management philosophy that focuses on such software development that relies on feedback and incremental changes.",
+      "kind": "Multiple choice",
+      "topic": "method",
+      "ref": "SRA_08 · slide 8",
+      "why": "Agile methodology is a project management philosophy based on feedback and incremental changes.",
+      "options": [
+        "methodology",
+        "management",
+        "requirements",
+        "procedure"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25F15",
+      "paper": "25F",
+      "num": "15",
+      "page": 43,
+      "q": "The user of the system, which means a human user, a machine, or even another system is called …",
+      "kind": "Multiple choice",
+      "topic": "actor",
+      "ref": "SRA_09 · slide 8",
+      "why": "An actor can be a human, a machine or another system that uses the modeled system.",
+      "options": [
+        "Actor",
+        "Use Case",
+        "Interface",
+        "State"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25F16",
+      "paper": "25F",
+      "num": "16",
+      "page": 43,
+      "q": "The participants in Observation elicitation technique are …",
+      "kind": "Multiple choice",
+      "topic": "observe",
+      "ref": "SRA_04 · slides 5–7",
+      "why": "The slides distinguish the observer who records work from the participants doing it. They mention stakeholders but do not assign participants a single option here.",
+      "options": [
+        "Experts",
+        "Observers",
+        "Stakeholders",
+        "Moderators"
+      ],
+      "answer": "?"
+    },
+    {
+      "id": "25F17",
+      "paper": "25F",
+      "num": "17",
+      "page": 44,
+      "q": "All about obtaining information from stakeholders is called requirements …",
+      "kind": "Multiple choice",
+      "topic": "elicit",
+      "ref": "SRA_03 · slide 3",
+      "why": "Requirements elicitation means gathering information from stakeholders to understand their requirements.",
+      "options": [
+        "Evaluation",
+        "Documentation",
+        "Validation",
+        "Elicitation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "25F18",
+      "paper": "25F",
+      "num": "18",
+      "page": 44,
+      "q": "Agile approaches often collect user requirements incrementally and write these on …",
+      "kind": "Multiple choice",
+      "topic": "cards",
+      "ref": "SRA_05 · slide 23",
+      "why": "Agile teams record short user stories on cards or whiteboards as requirements emerge.",
+      "options": [
+        "requirement document",
+        "whiteboards",
+        "cards",
+        "B and C"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "25F19",
+      "paper": "25F",
+      "num": "19",
+      "page": 44,
+      "q": "A static Object diagram is an instance of …",
+      "kind": "Multiple choice",
+      "topic": "object",
+      "ref": "SRA_09 · slide 36",
+      "why": "A static object diagram shows instances and their values at one point in time. It is an instance of a class diagram.",
+      "options": [
+        "Sequence diagram",
+        "Class diagram",
+        "Activity diagram",
+        "Use case diagram"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25F20",
+      "paper": "25F",
+      "num": "20",
+      "page": 44,
+      "q": "The goal of … is to provide better quality and consistency of product development.",
+      "kind": "Multiple choice",
+      "topic": "goal",
+      "ref": "SRA_06 · slide 3",
+      "why": "Traceability links documentation or code to its origin to maintain quality and consistency through development.",
+      "options": [
+        "Usability",
+        "Traceability",
+        "Accessibility",
+        "Flexibility"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25F21",
+      "paper": "25F",
+      "num": "21",
+      "page": 44,
+      "q": "The process of checking that requirements define the system that the customer really wants is called requirements …",
+      "kind": "Multiple choice",
+      "topic": "validation",
+      "ref": "SRA_07 · slide 3",
+      "why": "Requirements validation checks whether the requirements define the system the customer really wants.",
+      "options": [
+        "Elicitation",
+        "Specification",
+        "Validation",
+        "Evaluation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25F22",
+      "paper": "25F",
+      "num": "22",
+      "page": 44,
+      "q": "Domain engineering has been criticized for focusing too much on …",
+      "kind": "Multiple choice",
+      "topic": "reuse",
+      "ref": "SRA_02 · slide 9",
+      "why": "The criticism names both engineering-for-reuse and engineering-with-reuse as drawing attention away from engineering-for-use.",
+      "options": [
+        "engineering-for-reuse",
+        "engineering-with-reuse",
+        "engineering-for-use",
+        "A and B"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "25F23",
+      "paper": "25F",
+      "num": "23",
+      "page": 45,
+      "q": "The requirements are analyzed systematically by a team of … who check for errors and inconsistencies.",
+      "kind": "Multiple choice",
+      "topic": "review",
+      "ref": "SRA_07 · slide 6",
+      "why": "Reviewers systematically examine requirements for errors and inconsistencies.",
+      "options": [
+        "Customers",
+        "Stakeholders",
+        "Engineers",
+        "Reviewers"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "25F24",
+      "paper": "25F",
+      "num": "24",
+      "page": 45,
+      "q": "Task needs to complete over a short time is called as a …",
+      "kind": "Multiple choice",
+      "topic": "sprint",
+      "ref": "SRA_08 · slide 15",
+      "why": "The team chooses tasks for a short period of work called a sprint.",
+      "options": [
+        "model",
+        "sprint",
+        "job",
+        "process"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25F25",
+      "paper": "25F",
+      "num": "25",
+      "page": 45,
+      "q": "The physical form of a Requirements Traceability is a/an …",
+      "kind": "Multiple choice",
+      "topic": "matrix",
+      "ref": "SRA_06 · slide 10",
+      "why": "A requirements traceability matrix (RTM) is a table linking requirements to business needs, other requirements or deliverables.",
+      "options": [
+        "equation",
+        "vector",
+        "matrix",
+        "diagram"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25F26",
+      "paper": "25F",
+      "num": "26",
+      "page": 45,
+      "q": "Traceability must provide assurances that stakeholder expectations have been met and that no unspecified features have been added to end results, this characteristic is called …",
+      "kind": "Multiple choice",
+      "topic": "audit",
+      "ref": "SRA_06 · slide 18",
+      "why": "Auditability provides assurance that stakeholder expectations were met and no unspecified features were added.",
+      "options": [
+        "Origin Points",
+        "Key Associations",
+        "Technical Specificity",
+        "Auditability"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "25F27",
+      "paper": "25F",
+      "num": "27",
+      "page": 45,
+      "q": "To permit traceability, each requirement must be … so that you can refer to it unambiguously through the project.",
+      "kind": "Multiple choice",
+      "topic": "unique",
+      "ref": "SRA_06 · slide 21",
+      "why": "Unique labels let the team refer to each requirement unambiguously throughout the project.",
+      "options": [
+        "uniquely labeled",
+        "updated",
+        "managed",
+        "changed"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25F28",
+      "paper": "25F",
+      "num": "28",
+      "page": 45,
+      "q": "The process of developing abstract models of a system is called system …",
+      "kind": "Multiple choice",
+      "topic": "model",
+      "ref": "SRA_09 · slide 3",
+      "why": "System modeling develops abstract models that each represent a different view of the system.",
+      "options": [
+        "modeling",
+        "analysis",
+        "manipulation",
+        "definition"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25F29",
+      "paper": "25F",
+      "num": "29",
+      "page": 46,
+      "q": "The requirements document should not include details of the system …",
+      "kind": "Multiple choice",
+      "topic": "details",
+      "ref": "SRA_05 · slide 10",
+      "why": "The document should describe external behavior and omit architecture and design details. Slide 13 notes an exception for complex systems.",
+      "options": [
+        "Internal behavior",
+        "Architecture",
+        "Design",
+        "All of them"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "25F30",
+      "paper": "25F",
+      "num": "30",
+      "page": 46,
+      "q": "Requirement traceability is a tool used in project management of software development projects to … the requirements.",
+      "kind": "Multiple choice",
+      "topic": "track",
+      "ref": "SRA_06 · slide 7",
+      "why": "Requirements traceability tracks requirements through development so components receive adequate testing and consistent quality.",
+      "options": [
+        "keep track",
+        "write down",
+        "elicit",
+        "check validity"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25B1",
+      "paper": "25B",
+      "num": "1",
+      "page": 57,
+      "q": "We must inform the participants in the observation session that their performance is …",
+      "kind": "Multiple choice",
+      "topic": "judge",
+      "ref": "SRA_04 · slide 5",
+      "why": "Participants must be told that the observation does not judge their performance.",
+      "options": [
+        "judged",
+        "not judged",
+        "ignored",
+        "important"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25B2",
+      "paper": "25B",
+      "num": "2",
+      "page": 57,
+      "q": "The process of writing down the user and system requirements in a requirements document is called requirements …",
+      "kind": "Multiple choice",
+      "topic": "spec",
+      "ref": "SRA_05 · slide 9",
+      "why": "Requirements specification is the process of recording user and system requirements in a requirements document.",
+      "options": [
+        "elicitation",
+        "analysis",
+        "specification",
+        "maintenance"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25B3",
+      "paper": "25B",
+      "num": "3",
+      "page": 57,
+      "q": "Structured natural language is a way of writing …",
+      "kind": "Multiple choice",
+      "topic": "structured",
+      "ref": "SRA_05 · slide 16",
+      "why": "Structured natural language uses standard forms or templates to specify system requirements.",
+      "options": [
+        "user requirements only",
+        "system requirements only",
+        "A & B",
+        "None of them"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25B4",
+      "paper": "25B",
+      "num": "4",
+      "page": 57,
+      "q": "… are a way of describing interactions between users and a system using a graphical model and structured text.",
+      "kind": "Multiple choice",
+      "topic": "use",
+      "ref": "SRA_05 · slide 19",
+      "why": "Use cases describe user interactions through a graphical model and structured text.",
+      "options": [
+        "Use cases",
+        "Natural language",
+        "Structured natural language",
+        "Mathematical specifications"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25B5",
+      "paper": "25B",
+      "num": "5",
+      "page": 57,
+      "q": "… is required to manage focus group discussions.",
+      "kind": "Multiple choice",
+      "topic": "moderator",
+      "ref": "SRA_03 · slide 14",
+      "why": "The moderator manages the focus group and works with analysts to interpret the results.",
+      "options": [
+        "moderator",
+        "manager",
+        "business analyst",
+        "software engineer"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25B6",
+      "paper": "25B",
+      "num": "6",
+      "page": 57,
+      "q": "Domain engineering phase that aims to produce a generic architecture to which all systems within the domain can conform is …",
+      "kind": "Multiple choice",
+      "topic": "design",
+      "ref": "SRA_02 · slide 8",
+      "why": "Domain design uses the domain model to produce a generic architecture for systems in the domain.",
+      "options": [
+        "domain analysis",
+        "domain design",
+        "domain specification",
+        "domain implementation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25B7",
+      "paper": "25B",
+      "num": "7",
+      "page": 57,
+      "q": "The product family engineering process phase that is responsible for outlining market strategies and defining a scope is …",
+      "kind": "Multiple choice",
+      "topic": "management",
+      "ref": "SRA_02 · slide 11",
+      "why": "Product management sets market strategy and defines the scope of the product family.",
+      "options": [
+        "product management",
+        "domain engineering",
+        "product engineering",
+        "domain management"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25B8",
+      "paper": "25B",
+      "num": "8",
+      "page": 57,
+      "q": "The purpose of … is to explore and identify information related to change.",
+      "kind": "Multiple choice",
+      "topic": "conduct",
+      "ref": "SRA_03 · slide 5",
+      "why": "Conducting elicitation explores and identifies information related to a change.",
+      "options": [
+        "preparing for elicitation",
+        "conducting elicitation",
+        "confirming elicitation results",
+        "assessing elicitation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25B9",
+      "paper": "25B",
+      "num": "9",
+      "page": 57,
+      "q": "If the interviewer has a predefined set of questions then the interview is called …",
+      "kind": "Multiple choice",
+      "topic": "fixed",
+      "ref": "SRA_03 · slide 7",
+      "why": "A predefined set of questions is the distinguishing feature of a structured interview.",
+      "options": [
+        "a structured interview.",
+        "an unstructured interview.",
+        "a complete interview",
+        "a smart interview"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25B10",
+      "paper": "25B",
+      "num": "10",
+      "page": 57,
+      "q": "The elicitation technique that gives a visual representation of the product is called …",
+      "kind": "Multiple choice",
+      "topic": "proto",
+      "ref": "SRA_04 · slide 9",
+      "why": "Prototyping gives stakeholders a visual representation of the product so they can give early feedback.",
+      "options": [
+        "interview",
+        "focus group",
+        "prototyping",
+        "requirement workshops"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25M1",
+      "paper": "25M",
+      "num": "1",
+      "page": 46,
+      "q": "The … technique is more process oriented and formal as compared to other elicitation techniques.",
+      "kind": "Multiple choice",
+      "topic": "workshop",
+      "ref": "SRA_04 · slide 10",
+      "why": "Requirements workshops are formal, process-oriented meetings that bring participants together to define requirements.",
+      "options": [
+        "interview",
+        "Focus group",
+        "requirement workshops",
+        "prototype"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25M2",
+      "paper": "25M",
+      "num": "2",
+      "page": 46,
+      "q": "The output of … is a set of common and variable requirements for all products in the product line.",
+      "kind": "Multiple choice",
+      "topic": "common",
+      "ref": "SRA_02 · slide 12",
+      "why": "Domain engineering gathers requirements shared across the product line and those that vary by product.",
+      "options": [
+        "product management",
+        "domain engineering",
+        "product engineering",
+        "domain management"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25M3",
+      "paper": "25M",
+      "num": "3",
+      "page": 46,
+      "q": "The elicitation technique that is used to generate new ideas and find a solution for a specific issue is …",
+      "kind": "Multiple choice",
+      "topic": "brain",
+      "ref": "SRA_03 · slide 10",
+      "why": "Brainstorming generates new ideas and possible solutions to a specific issue.",
+      "options": [
+        "brainstorming",
+        "observation",
+        "requirement workshops",
+        "prototyping"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25M4",
+      "paper": "25M",
+      "num": "4",
+      "page": 47,
+      "q": "Structured natural language is a way of writing …",
+      "kind": "Multiple choice",
+      "topic": "structured",
+      "ref": "SRA_05 · slide 16",
+      "why": "Structured natural language uses standard forms or templates to specify system requirements.",
+      "options": [
+        "user requirements only",
+        "system requirements only",
+        "A & B",
+        "None of them"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25M5",
+      "paper": "25M",
+      "num": "5",
+      "page": 47,
+      "q": "… read the requirement documents to plan a bid for the system and to plan the system development process.",
+      "kind": "Multiple choice",
+      "topic": "manager",
+      "ref": "SRA_05 · slide 24",
+      "why": "Managers use the document to plan a bid and the system development process.",
+      "options": [
+        "System customers",
+        "System managers",
+        "System engineers",
+        "System test engineers"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25M6",
+      "paper": "25M",
+      "num": "6",
+      "page": 47,
+      "q": "The elicitation technique that gives a visual representation of the product is called …",
+      "kind": "Multiple choice",
+      "topic": "proto",
+      "ref": "SRA_04 · slide 9",
+      "why": "Prototyping gives stakeholders a visual representation of the product so they can give early feedback.",
+      "options": [
+        "interview",
+        "focus group",
+        "prototyping",
+        "requirement workshops"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25M7",
+      "paper": "25M",
+      "num": "7",
+      "page": 47,
+      "q": "In … the information gathered in the elicitation session is checked for accuracy.",
+      "kind": "Multiple choice",
+      "topic": "confirm",
+      "ref": "SRA_03 · slide 5",
+      "why": "Confirming elicitation results checks the accuracy of the information gathered in the session.",
+      "options": [
+        "preparing for elicitation",
+        "conducting elicitation",
+        "confirming elicitation results",
+        "assessing elicitation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25M8",
+      "paper": "25M",
+      "num": "8",
+      "page": 47,
+      "q": "The product family engineering process phase that builds a complete and new product is …",
+      "kind": "Multiple choice",
+      "topic": "product",
+      "ref": "SRA_02 · slide 13",
+      "why": "Product engineering builds the individual product using the common and variable features of the family.",
+      "options": [
+        "product management",
+        "domain engineering",
+        "product engineering",
+        "domain management"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25M9",
+      "paper": "25M",
+      "num": "9",
+      "page": 47,
+      "q": "… read the requirement documents to check that they meet their needs.",
+      "kind": "Multiple choice",
+      "topic": "customers",
+      "ref": "SRA_05 · slide 24",
+      "why": "Customers check the documented requirements against their needs and specify changes.",
+      "options": [
+        "System customers",
+        "System managers",
+        "System engineers",
+        "System test engineers"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25M10",
+      "paper": "25M",
+      "num": "10",
+      "page": 48,
+      "q": "… are a way of describing interactions between users and a system using a graphical model and structured text.",
+      "kind": "Multiple choice",
+      "topic": "use",
+      "ref": "SRA_05 · slide 19",
+      "why": "Use cases describe user interactions through a graphical model and structured text.",
+      "options": [
+        "Use cases",
+        "Natural language",
+        "Structured natural language",
+        "Mathematical specifications"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25M11",
+      "paper": "25M",
+      "num": "11",
+      "page": 48,
+      "q": "Constraints on the services offered by the system are called …",
+      "kind": "Multiple choice",
+      "topic": "non",
+      "ref": "SRA_04 · slide 14",
+      "why": "Non-functional requirements constrain services or functions, including timing, process and standards constraints.",
+      "options": [
+        "functional requirements",
+        "active requirements",
+        "planned requirements",
+        "non-functional requirements"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "25M12",
+      "paper": "25M",
+      "num": "12",
+      "page": 48,
+      "q": "If the interviewer has a predefined set of questions then the interview is called …",
+      "kind": "Multiple choice",
+      "topic": "fixed",
+      "ref": "SRA_03 · slide 7",
+      "why": "A predefined set of questions is the distinguishing feature of a structured interview.",
+      "options": [
+        "a structured interview.",
+        "an unstructured interview.",
+        "a complete interview",
+        "a smart interview"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25M13",
+      "paper": "25M",
+      "num": "13",
+      "page": 48,
+      "q": "The process of writing down the user and system requirements in a requirements document is called requirements …",
+      "kind": "Multiple choice",
+      "topic": "spec",
+      "ref": "SRA_05 · slide 9",
+      "why": "Requirements specification is the process of recording user and system requirements in a requirements document.",
+      "options": [
+        "elicitation",
+        "analysis",
+        "specification",
+        "maintenance"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "25M14",
+      "paper": "25M",
+      "num": "14",
+      "page": 48,
+      "q": "The purpose of … is to explore and identify information related to change.",
+      "kind": "Multiple choice",
+      "topic": "conduct",
+      "ref": "SRA_03 · slide 5",
+      "why": "Conducting elicitation explores and identifies information related to a change.",
+      "options": [
+        "preparing for elicitation",
+        "conducting elicitation",
+        "confirming elicitation results",
+        "assessing elicitation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25M15",
+      "paper": "25M",
+      "num": "15",
+      "page": 48,
+      "q": "… is required to manage focus group discussions.",
+      "kind": "Multiple choice",
+      "topic": "moderator",
+      "ref": "SRA_03 · slide 14",
+      "why": "The moderator manages the focus group and works with analysts to interpret the results.",
+      "options": [
+        "moderator",
+        "manager",
+        "business analyst",
+        "software engineer"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25M16",
+      "paper": "25M",
+      "num": "16",
+      "page": 49,
+      "q": "We must inform the participants in the observation session that their performance is …",
+      "kind": "Multiple choice",
+      "topic": "judge",
+      "ref": "SRA_04 · slide 5",
+      "why": "Participants must be told that the observation does not judge their performance.",
+      "options": [
+        "judged",
+        "not judged",
+        "ignored",
+        "important"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "25M17",
+      "paper": "25M",
+      "num": "17",
+      "page": 49,
+      "q": "Statements of services the system should provide are called …",
+      "kind": "Multiple choice",
+      "topic": "func",
+      "ref": "SRA_04 · slide 13",
+      "why": "Functional requirements state the services the system provides and how it reacts to inputs or situations.",
+      "options": [
+        "functional requirements",
+        "active requirements",
+        "planned requirements",
+        "non-functional requirements"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25M18",
+      "paper": "25M",
+      "num": "18",
+      "page": 49,
+      "q": "The product family engineering process phase that is responsible for outlining market strategies and defining a scope is …",
+      "kind": "Multiple choice",
+      "topic": "management",
+      "ref": "SRA_02 · slide 11",
+      "why": "Product management sets market strategy and defines the scope of the product family.",
+      "options": [
+        "product management",
+        "domain engineering",
+        "product engineering",
+        "domain management"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25M19",
+      "paper": "25M",
+      "num": "19",
+      "page": 49,
+      "q": "Domain engineering is focusing too much on …",
+      "kind": "Multiple choice",
+      "topic": "reuse",
+      "ref": "SRA_02 · slide 9",
+      "why": "The criticism names both engineering-for-reuse and engineering-with-reuse as drawing attention away from engineering-for-use.",
+      "options": [
+        "engineering-for-reuse",
+        "reuse-for-engineering",
+        "engineering-for-use",
+        "use-for-engineering"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "25M20",
+      "paper": "25M",
+      "num": "20",
+      "page": 49,
+      "q": "Domain engineering phase that aims to produce a generic architecture to which all systems within the domain can conform is …",
+      "kind": "Multiple choice",
+      "topic": "design",
+      "ref": "SRA_02 · slide 8",
+      "why": "Domain design uses the domain model to produce a generic architecture for systems in the domain.",
+      "options": [
+        "domain analysis",
+        "domain design",
+        "domain specification",
+        "domain implementation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F1",
+      "paper": "23F",
+      "num": "1",
+      "page": 31,
+      "q": "… is the third step for gathering agile requirements.",
+      "kind": "Multiple choice",
+      "topic": "finalize",
+      "ref": "SRA_08 · slide 20",
+      "why": "The third step is to finalize the requirements after narrowing them down.",
+      "options": [
+        "Determine a shared goal",
+        "Narrow requirements",
+        "Finalize requirements",
+        "testing requirements"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F2",
+      "paper": "23F",
+      "num": "2",
+      "page": 31,
+      "q": "… read the requirement documents to understand the system and the relation between its parts.",
+      "kind": "Multiple choice",
+      "topic": "maintenance",
+      "ref": "SRA_05 · slide 24",
+      "why": "Maintenance engineers use the document to understand the system and the relationships between its parts.",
+      "options": [
+        "System customers",
+        "System managers",
+        "System maintenance engineers",
+        "System test engineers"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F3",
+      "paper": "23F",
+      "num": "3",
+      "page": 31,
+      "q": "Requirements … is the process of checking that requirements define the system that the customer really wants.",
+      "kind": "Multiple choice",
+      "topic": "validation",
+      "ref": "SRA_07 · slide 3",
+      "why": "Requirements validation checks whether the requirements define the system the customer really wants.",
+      "options": [
+        "validation",
+        "verification",
+        "maintenance",
+        "usability"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F4",
+      "paper": "23F",
+      "num": "4",
+      "page": 32,
+      "q": "In complex system industries like aerospace or defense, traceability is often a …",
+      "kind": "Multiple choice",
+      "topic": "legal",
+      "ref": "SRA_06 · slide 4",
+      "why": "In aerospace and defense, traceability can be a legal constraint for proving compliance with standards.",
+      "options": [
+        "illegal",
+        "legal",
+        "ignored",
+        "useless"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F5",
+      "paper": "23F",
+      "num": "5",
+      "page": 32,
+      "q": "Constraints on the services offered by the system are called …",
+      "kind": "Multiple choice",
+      "topic": "non",
+      "ref": "SRA_04 · slide 14",
+      "why": "Non-functional requirements constrain services or functions, including timing, process and standards constraints.",
+      "options": [
+        "functional requirements",
+        "active requirements",
+        "planned requirements",
+        "non-functional requirements"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "23F6",
+      "paper": "23F",
+      "num": "6",
+      "page": 32,
+      "q": "Natural language is a way of writing …",
+      "kind": "Multiple choice",
+      "topic": "natural",
+      "ref": "SRA_05 · slide 9",
+      "why": "User requirements usually use natural language. System requirements can also use natural language.",
+      "options": [
+        "user requirements",
+        "system requirements",
+        "(A) & (B)",
+        "None"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F7",
+      "paper": "23F",
+      "num": "7",
+      "page": 32,
+      "q": "The … technique is more process-oriented and formal as compared to other elicitation techniques.",
+      "kind": "Multiple choice",
+      "topic": "workshop",
+      "ref": "SRA_04 · slide 10",
+      "why": "Requirements workshops are formal, process-oriented meetings that bring participants together to define requirements.",
+      "options": [
+        "interview",
+        "focus group",
+        "requirement workshops",
+        "prototyping"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F8",
+      "paper": "23F",
+      "num": "8",
+      "page": 32,
+      "q": "… check that the requirements should not conflict.",
+      "kind": "Multiple choice",
+      "topic": "consistent",
+      "ref": "SRA_07 · slide 4",
+      "why": "Consistency checks look for requirements that conflict with each other.",
+      "options": [
+        "Validity checks",
+        "Consistency checks",
+        "Completeness checks",
+        "Realism checks"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F9",
+      "paper": "23F",
+      "num": "9",
+      "page": 32,
+      "q": "… read the requirement documents to plan a bid for the system and to plan the system development process.",
+      "kind": "Multiple choice",
+      "topic": "manager",
+      "ref": "SRA_05 · slide 24",
+      "why": "Managers use the document to plan a bid and the system development process.",
+      "options": [
+        "System customers",
+        "System managers",
+        "System engineers",
+        "System test engineers"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F10",
+      "paper": "23F",
+      "num": "10",
+      "page": 33,
+      "q": "… are a way of describing interactions between users and a system using a graphical model and structured text.",
+      "kind": "Multiple choice",
+      "topic": "use",
+      "ref": "SRA_05 · slide 19",
+      "why": "Use cases describe user interactions through a graphical model and structured text.",
+      "options": [
+        "Use cases",
+        "Natural languages",
+        "Structured natural languages",
+        "Mathematical specifications"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F11",
+      "paper": "23F",
+      "num": "11",
+      "page": 33,
+      "q": "UML in system modeling stands for …",
+      "kind": "Multiple choice",
+      "topic": "uml",
+      "ref": "SRA_09 · slide 4",
+      "why": "UML expands to Unified Modeling Language, the standard language for modeling software systems.",
+      "options": [
+        "Uniform Modeling Language",
+        "Unified Modeling Language",
+        "Unique Modeling Language",
+        "Unified Manipulation Language"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F12",
+      "paper": "23F",
+      "num": "12",
+      "page": 33,
+      "q": "A … is required to manage focus group discussions.",
+      "kind": "Multiple choice",
+      "topic": "moderator",
+      "ref": "SRA_03 · slide 14",
+      "why": "The moderator manages the focus group and works with analysts to interpret the results.",
+      "options": [
+        "moderator",
+        "manager",
+        "business analyst",
+        "software engineer"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F13",
+      "paper": "23F",
+      "num": "13",
+      "page": 33,
+      "q": "The stage where the requirements document and, where necessary, the system design and implementation are modified is called change …",
+      "kind": "Multiple choice",
+      "topic": "implement",
+      "ref": "SRA_07 · slide 10",
+      "why": "Change implementation modifies the requirements document, system design and implementation.",
+      "options": [
+        "specification",
+        "analysis and costing",
+        "implementation",
+        "maintenance"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F14",
+      "paper": "23F",
+      "num": "14",
+      "page": 33,
+      "q": "The process of developing abstract models of a system is called …",
+      "kind": "Multiple choice",
+      "topic": "model",
+      "ref": "SRA_09 · slide 3",
+      "why": "System modeling develops abstract models that each represent a different view of the system.",
+      "options": [
+        "system modeling",
+        "system analysis",
+        "system manipulation",
+        "system definition"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F15",
+      "paper": "23F",
+      "num": "15",
+      "page": 33,
+      "q": "Domain engineering is focusing too much on …",
+      "kind": "Multiple choice",
+      "topic": "reuse",
+      "ref": "SRA_02 · slide 9",
+      "why": "The criticism names both engineering-for-reuse and engineering-with-reuse as drawing attention away from engineering-for-use.",
+      "options": [
+        "engineering-for-reuse",
+        "reuse-for-engineering",
+        "engineering-for-use",
+        "use-for-engineering"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F16",
+      "paper": "23F",
+      "num": "16",
+      "page": 34,
+      "q": "… is the second step for gathering agile requirements.",
+      "kind": "Multiple choice",
+      "topic": "narrow",
+      "ref": "SRA_08 · slide 19",
+      "why": "The second step narrows the requirements after a shared goal has been agreed.",
+      "options": [
+        "Determine a shared goal",
+        "Narrow requirements",
+        "Finalize requirements",
+        "testing requirements"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F17",
+      "paper": "23F",
+      "num": "17",
+      "page": 34,
+      "q": "When tracing all requirements is simply time-prohibitive, the analyst may be selective based on …",
+      "kind": "Multiple choice",
+      "topic": "cost",
+      "ref": "SRA_06 · slide 22",
+      "why": "The slide explicitly says selection may be based on cost when tracing everything takes too long. It then explains how value-based tracing focuses effort on important requirements.",
+      "options": [
+        "cost",
+        "importance",
+        "effort",
+        "complexity"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F18",
+      "paper": "23F",
+      "num": "18",
+      "page": 34,
+      "q": "The most common technique used for requirements elicitation is …",
+      "kind": "Multiple choice",
+      "topic": "interview",
+      "ref": "SRA_03 · slide 7",
+      "why": "Interviews are the most common technique. The interviewer asks stakeholders questions directly to obtain information.",
+      "options": [
+        "interview",
+        "brainstorming",
+        "requirement workshops",
+        "prototyping"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F19",
+      "paper": "23F",
+      "num": "19",
+      "page": 34,
+      "q": "… check that the requirements in the document can be implemented within the proposed budget and schedule for the system development.",
+      "kind": "Multiple choice",
+      "topic": "realism",
+      "ref": "SRA_07 · slide 5",
+      "why": "Realism checks ask whether implementation is possible within the proposed budget and schedule.",
+      "options": [
+        "Validity checks",
+        "Consistency checks",
+        "Completeness checks",
+        "Realism checks"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "23F20",
+      "paper": "23F",
+      "num": "20",
+      "page": 34,
+      "q": "Easier impact analysis is one benefit of requirements …",
+      "kind": "Multiple choice",
+      "topic": "impact",
+      "ref": "SRA_06 · slide 14",
+      "why": "Traceability exposes links to other parts of the project, making it easier to assess the impact of changes or mistakes.",
+      "options": [
+        "testing",
+        "maintenance",
+        "analysis",
+        "traceability"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "23F21",
+      "paper": "23F",
+      "num": "21",
+      "page": 34,
+      "q": "… is the first step for gathering agile requirements.",
+      "kind": "Multiple choice",
+      "topic": "shared",
+      "ref": "SRA_08 · slide 18",
+      "why": "Gathering agile requirements starts by determining a shared goal with the project stakeholders.",
+      "options": [
+        "Determine a shared goal",
+        "Narrow requirements",
+        "Finalize requirements",
+        "testing requirements"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F22",
+      "paper": "23F",
+      "num": "22",
+      "page": 35,
+      "q": "Once an iteration ends in agile development, the features must be sent to … directly.",
+      "kind": "Multiple choice",
+      "topic": "customer",
+      "ref": "SRA_08 · slide 4",
+      "why": "At the end of each agile iteration the new features go directly to customers.",
+      "options": [
+        "customers",
+        "testers",
+        "developers",
+        "team managers"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F23",
+      "paper": "23F",
+      "num": "23",
+      "page": 35,
+      "q": "In … frequent demos are given to the client so that client can get an idea of how the product will look like.",
+      "kind": "Multiple choice",
+      "topic": "demo",
+      "ref": "SRA_04 · slide 8",
+      "why": "Frequent prototype demonstrations let clients give feedback and uncover missing requirements.",
+      "options": [
+        "interview",
+        "brainstorming",
+        "requirement workshops",
+        "prototyping"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "23F24",
+      "paper": "23F",
+      "num": "24",
+      "page": 35,
+      "q": "The output of … is a set of common and variable requirements for all products in the product line.",
+      "kind": "Multiple choice",
+      "topic": "common",
+      "ref": "SRA_02 · slide 12",
+      "why": "Domain engineering gathers requirements shared across the product line and those that vary by product.",
+      "options": [
+        "product management",
+        "domain engineering",
+        "product engineering",
+        "domain management"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F25",
+      "paper": "23F",
+      "num": "25",
+      "page": 35,
+      "q": "The elicitation technique that has structured meetings involving stakeholders is called …",
+      "kind": "Multiple choice",
+      "topic": "workshop",
+      "ref": "SRA_04 · slide 10",
+      "why": "Requirements workshops are formal, process-oriented meetings that bring participants together to define requirements.",
+      "options": [
+        "focus group",
+        "requirement workshops",
+        "brainstorming",
+        "observation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F26",
+      "paper": "23F",
+      "num": "26",
+      "page": 35,
+      "q": "The flowchart to represent the flow of control between activities in a system is called …",
+      "kind": "Multiple choice",
+      "topic": "activity",
+      "ref": "SRA_09 · slide 10",
+      "why": "Activity diagrams represent workflows and step-by-step actions, including selection, repetition and concurrency.",
+      "options": [
+        "State diagram",
+        "Sequence diagram",
+        "Activity diagram",
+        "Communication diagram"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F27",
+      "paper": "23F",
+      "num": "27",
+      "page": 35,
+      "q": "… check that the requirements in the document reflect the real needs of system users.",
+      "kind": "Multiple choice",
+      "topic": "valid",
+      "ref": "SRA_07 · slide 4",
+      "why": "Validity checks specifically compare documented requirements with the real needs of users.",
+      "options": [
+        "Validity checks",
+        "Consistency checks",
+        "Completeness checks",
+        "Realism checks"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F28",
+      "paper": "23F",
+      "num": "28",
+      "page": 36,
+      "q": "… in software engineering describes the extent to which documentation or code can be traced back to its point of origin.",
+      "kind": "Multiple choice",
+      "topic": "goal",
+      "ref": "SRA_06 · slide 3",
+      "why": "Traceability links documentation or code to its origin to maintain quality and consistency through development.",
+      "options": [
+        "Traceability",
+        "Reliability",
+        "Security",
+        "Integrity"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F29",
+      "paper": "23F",
+      "num": "29",
+      "page": 36,
+      "q": "In agile project management system, the team members choose which tasks they need to complete over a short time, often referred to as a …",
+      "kind": "Multiple choice",
+      "topic": "sprint",
+      "ref": "SRA_08 · slide 15",
+      "why": "The team chooses tasks for a short period of work called a sprint.",
+      "options": [
+        "model",
+        "sprint",
+        "job",
+        "process"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F30",
+      "paper": "23F",
+      "num": "30",
+      "page": 36,
+      "q": "The product family engineering process phase that is responsible for outlining market strategies and defining a scope is …",
+      "kind": "Multiple choice",
+      "topic": "management",
+      "ref": "SRA_02 · slide 11",
+      "why": "Product management sets market strategy and defines the scope of the product family.",
+      "options": [
+        "product management",
+        "domain engineering",
+        "product engineering",
+        "domain management"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F31",
+      "paper": "23F",
+      "num": "31",
+      "page": 36,
+      "q": "To describe the functional requirements of the system, we can use …",
+      "kind": "Multiple choice",
+      "topic": "case",
+      "ref": "SRA_09 · slide 7",
+      "why": "Use case diagrams describe functional requirements, how actors interact at the system boundary and how the system responds.",
+      "options": [
+        "Use Case diagram",
+        "Class diagram",
+        "Object diagram",
+        "Sequence diagram"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F32",
+      "paper": "23F",
+      "num": "32",
+      "page": 36,
+      "q": "The process of verifying why certain features were included to the system is called …",
+      "kind": "Multiple choice",
+      "topic": "back",
+      "ref": "SRA_06 · slide 8",
+      "why": "Backward tracing asks why a feature was included. Forward tracing follows a requirement to its deliverables.",
+      "options": [
+        "forward trace",
+        "backward trace",
+        "bottom-up trace",
+        "up-down trace"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F33",
+      "paper": "23F",
+      "num": "33",
+      "page": 36,
+      "q": "The elicitation technique that is used to generate new ideas and find a solution for a specific issue is …",
+      "kind": "Multiple choice",
+      "topic": "brain",
+      "ref": "SRA_03 · slide 10",
+      "why": "Brainstorming generates new ideas and possible solutions to a specific issue.",
+      "options": [
+        "brainstorming",
+        "observation",
+        "requirement workshops",
+        "prototyping"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F34",
+      "paper": "23F",
+      "num": "34",
+      "page": 37,
+      "q": "Structured natural language is a way of writing …",
+      "kind": "Multiple choice",
+      "topic": "structured",
+      "ref": "SRA_05 · slide 16",
+      "why": "Structured natural language uses standard forms or templates to specify system requirements.",
+      "options": [
+        "user requirements only",
+        "system requirements only",
+        "both user and system requirements",
+        "neither user nor system requirements"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F35",
+      "paper": "23F",
+      "num": "35",
+      "page": 37,
+      "q": "Domain engineering phase that aims to produce a generic architecture to which all systems within the domain can conform is …",
+      "kind": "Multiple choice",
+      "topic": "design",
+      "ref": "SRA_02 · slide 8",
+      "why": "Domain design uses the domain model to produce a generic architecture for systems in the domain.",
+      "options": [
+        "domain analysis",
+        "domain design",
+        "domain specification",
+        "domain implementation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F36",
+      "paper": "23F",
+      "num": "36",
+      "page": 37,
+      "q": "… check that the requirements in the document define all functions and the constraints intended by the system user.",
+      "kind": "Multiple choice",
+      "topic": "complete",
+      "ref": "SRA_07 · slide 4",
+      "why": "Completeness checks ensure that the document covers all intended functions and constraints.",
+      "options": [
+        "Validity checks",
+        "Consistency checks",
+        "Completeness checks",
+        "Realism checks"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F37",
+      "paper": "23F",
+      "num": "37",
+      "page": 37,
+      "q": "With an agile approach, you can fix errors in the middle of the process as you get … frequently.",
+      "kind": "Multiple choice",
+      "topic": "feedback",
+      "ref": "SRA_08 · slide 7",
+      "why": "Frequent feedback lets an agile team correct errors during development.",
+      "options": [
+        "feedback",
+        "results",
+        "comments",
+        "evaluation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F38",
+      "paper": "23F",
+      "num": "38",
+      "page": 37,
+      "q": "Domain engineering phase that produces a domain model is …",
+      "kind": "Multiple choice",
+      "topic": "analysis",
+      "ref": "SRA_02 · slide 8",
+      "why": "Domain analysis defines the domain, gathers information and produces a domain model.",
+      "options": [
+        "domain analysis",
+        "domain design",
+        "domain implementation",
+        "domain specification"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F39",
+      "paper": "23F",
+      "num": "39",
+      "page": 37,
+      "q": "In … the information gathered in the elicitation session is checked for accuracy.",
+      "kind": "Multiple choice",
+      "topic": "confirm",
+      "ref": "SRA_03 · slide 5",
+      "why": "Confirming elicitation results checks the accuracy of the information gathered in the session.",
+      "options": [
+        "preparing for elicitation",
+        "conducting elicitation",
+        "confirming elicitation results",
+        "assessing elicitation"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F40",
+      "paper": "23F",
+      "num": "40",
+      "page": 38,
+      "q": "The process of writing down the user and system requirements in a requirements document is called requirements …",
+      "kind": "Multiple choice",
+      "topic": "spec",
+      "ref": "SRA_05 · slide 9",
+      "why": "Requirements specification is the process of recording user and system requirements in a requirements document.",
+      "options": [
+        "elicitation",
+        "analysis",
+        "specification",
+        "maintenance"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F41",
+      "paper": "23F",
+      "num": "41",
+      "page": 38,
+      "q": "In interview technique, the interviewer directs the question to the … to obtain information about the requirements.",
+      "kind": "Multiple choice",
+      "topic": "interview",
+      "ref": "SRA_03 · slide 7",
+      "why": "Interviews are the most common technique. The interviewer asks stakeholders questions directly to obtain information.",
+      "options": [
+        "system engineer",
+        "system stakeholders",
+        "system customers",
+        "system manager"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F42",
+      "paper": "23F",
+      "num": "42",
+      "page": 38,
+      "q": "Requirements traceability often takes the physical form of a …",
+      "kind": "Multiple choice",
+      "topic": "matrix",
+      "ref": "SRA_06 · slide 10",
+      "why": "A requirements traceability matrix (RTM) is a table linking requirements to business needs, other requirements or deliverables.",
+      "options": [
+        "Software Requirements Specification",
+        "Software Requirements Modeling",
+        "Requirements Traceability Matrix",
+        "System Prototype"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F43",
+      "paper": "23F",
+      "num": "43",
+      "page": 38,
+      "q": "If you're working to understand which coding sections are linked to which requirements, you might need a … tracing matrix.",
+      "kind": "Multiple choice",
+      "topic": "forward",
+      "ref": "SRA_06 · slide 24",
+      "why": "The lecture recommends a forward tracing matrix to identify code sections linked to requirements.",
+      "options": [
+        "forward",
+        "bidirectional",
+        "backward",
+        "bottom-up"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F44",
+      "paper": "23F",
+      "num": "44",
+      "page": 38,
+      "q": "The purpose of … is to explore and identify information related to change.",
+      "kind": "Multiple choice",
+      "topic": "conduct",
+      "ref": "SRA_03 · slide 5",
+      "why": "Conducting elicitation explores and identifies information related to a change.",
+      "options": [
+        "preparing for elicitation",
+        "conducting elicitation",
+        "confirming elicitation results",
+        "assessing elicitation"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F45",
+      "paper": "23F",
+      "num": "45",
+      "page": 38,
+      "q": "The agile … is a project management philosophy that focuses on such software development that relies on feedback and incremental changes.",
+      "kind": "Multiple choice",
+      "topic": "method",
+      "ref": "SRA_08 · slide 8",
+      "why": "Agile methodology is a project management philosophy based on feedback and incremental changes.",
+      "options": [
+        "methodology",
+        "management",
+        "requirements",
+        "procedure"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F46",
+      "paper": "23F",
+      "num": "46",
+      "page": 39,
+      "q": "Domain engineering phase that generates a customized program in the domain is …",
+      "kind": "Multiple choice",
+      "topic": "generate",
+      "ref": "SRA_02 · slide 8",
+      "why": "Domain implementation creates the process and tools for generating customized programs.",
+      "options": [
+        "domain analysis",
+        "domain design",
+        "domain specification",
+        "domain implementation"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "23F47",
+      "paper": "23F",
+      "num": "47",
+      "page": 39,
+      "q": "… read the requirement documents to check that they meet their needs.",
+      "kind": "Multiple choice",
+      "topic": "customers",
+      "ref": "SRA_05 · slide 24",
+      "why": "Customers check the documented requirements against their needs and specify changes.",
+      "options": [
+        "System customers",
+        "System managers",
+        "System engineers",
+        "System test engineers"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F48",
+      "paper": "23F",
+      "num": "48",
+      "page": 39,
+      "q": "The elicitation technique that gives a visual representation of the product is called …",
+      "kind": "Multiple choice",
+      "topic": "proto",
+      "ref": "SRA_04 · slide 9",
+      "why": "Prototyping gives stakeholders a visual representation of the product so they can give early feedback.",
+      "options": [
+        "interview",
+        "focus group",
+        "prototyping",
+        "requirement workshops"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F49",
+      "paper": "23F",
+      "num": "49",
+      "page": 39,
+      "q": "In … technique, the questions are directed to stakeholders to obtain information.",
+      "kind": "Multiple choice",
+      "topic": "interview",
+      "ref": "SRA_03 · slide 7",
+      "why": "Interviews are the most common technique. The interviewer asks stakeholders questions directly to obtain information.",
+      "options": [
+        "brainstorming",
+        "observation",
+        "interview",
+        "focus group"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F50",
+      "paper": "23F",
+      "num": "50",
+      "page": 39,
+      "q": "Domain engineering consists of … primary phases.",
+      "kind": "Multiple choice",
+      "topic": "three",
+      "ref": "SRA_02 · slide 7",
+      "why": "The slide gives both application and domain engineering three primary phases — analysis, design and implementation.",
+      "options": [
+        "one",
+        "two",
+        "three",
+        "four"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F51",
+      "paper": "23F",
+      "num": "51",
+      "page": 39,
+      "q": "Statements of services the system should provide are called …",
+      "kind": "Multiple choice",
+      "topic": "func",
+      "ref": "SRA_04 · slide 13",
+      "why": "Functional requirements state the services the system provides and how it reacts to inputs or situations.",
+      "options": [
+        "functional requirements",
+        "active requirements",
+        "planned requirements",
+        "non-functional requirements"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F52",
+      "paper": "23F",
+      "num": "52",
+      "page": 39,
+      "q": "The product family engineering process phase that builds a complete and new product is …",
+      "kind": "Multiple choice",
+      "topic": "product",
+      "ref": "SRA_02 · slide 13",
+      "why": "Product engineering builds the individual product using the common and variable features of the family.",
+      "options": [
+        "product management",
+        "domain engineering",
+        "product engineering",
+        "domain management"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F53",
+      "paper": "23F",
+      "num": "53",
+      "page": 40,
+      "q": "The purpose of … is to understand the elicitation activity scope, select the right techniques, and plan for appropriate resources.",
+      "kind": "Multiple choice",
+      "topic": "prepare",
+      "ref": "SRA_03 · slide 5",
+      "why": "Preparation defines the scope, selects suitable techniques and plans resources.",
+      "options": [
+        "preparing for elicitation",
+        "conducting elicitation",
+        "confirming elicitation results",
+        "assessing elicitation"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F54",
+      "paper": "23F",
+      "num": "54",
+      "page": 40,
+      "q": "… read the requirement documents to understand what system is to be developed.",
+      "kind": "Multiple choice",
+      "topic": "engineer",
+      "ref": "SRA_05 · slide 24",
+      "why": "System engineers read the requirements to understand which system they must develop.",
+      "options": [
+        "System customers",
+        "System managers",
+        "System engineers",
+        "System test engineers"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "23F55",
+      "paper": "23F",
+      "num": "55",
+      "page": 40,
+      "q": "If the interviewer has a predefined set of questions then the interview is called …",
+      "kind": "Multiple choice",
+      "topic": "fixed",
+      "ref": "SRA_03 · slide 7",
+      "why": "A predefined set of questions is the distinguishing feature of a structured interview.",
+      "options": [
+        "a structured interview.",
+        "an unstructured interview.",
+        "a complete interview",
+        "a smart interview"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "23F56",
+      "paper": "23F",
+      "num": "56",
+      "page": 40,
+      "q": "We must inform the participants in the observation session that their performance is …",
+      "kind": "Multiple choice",
+      "topic": "judge",
+      "ref": "SRA_04 · slide 5",
+      "why": "Participants must be told that the observation does not judge their performance.",
+      "options": [
+        "judged",
+        "not judged",
+        "ignored",
+        "important"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F57",
+      "paper": "23F",
+      "num": "57",
+      "page": 40,
+      "q": "The stage where a decision is made as to whether or not to proceed with the requirements change is called change …",
+      "kind": "Multiple choice",
+      "topic": "costing",
+      "ref": "SRA_07 · slide 10",
+      "why": "Change analysis and costing assesses impact and cost before deciding whether to proceed.",
+      "options": [
+        "specification",
+        "analysis and costing",
+        "implementation",
+        "maintenance"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F58",
+      "paper": "23F",
+      "num": "58",
+      "page": 40,
+      "q": "The … model focuses on an iterative and incremental approach to software development.",
+      "kind": "Multiple choice",
+      "topic": "agile",
+      "ref": "SRA_08 · slide 4",
+      "why": "The agile model develops software iteratively and incrementally. Waterfall proceeds sequentially.",
+      "options": [
+        "waterfall",
+        "agile",
+        "traditional",
+        "old"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "23F59",
+      "paper": "23F",
+      "num": "59",
+      "page": 41,
+      "q": "… read the requirement documents to develop validation tests for the system.",
+      "kind": "Multiple choice",
+      "topic": "test",
+      "ref": "SRA_05 · slide 24",
+      "why": "System test engineers use the document to develop validation tests.",
+      "options": [
+        "System customers",
+        "System managers",
+        "System engineers",
+        "System test engineers"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "23F60",
+      "paper": "23F",
+      "num": "60",
+      "page": 41,
+      "q": "To permit traceability, each requirement must be … labeled.",
+      "kind": "Multiple choice",
+      "topic": "unique",
+      "ref": "SRA_06 · slide 21",
+      "why": "Unique labels let the team refer to each requirement unambiguously throughout the project.",
+      "options": [
+        "uniquely",
+        "duplicated",
+        "no",
+        "similar"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "DEF-1",
+      "paper": "DEF",
+      "num": "1",
+      "page": 66,
+      "q": "A collection of computer programs, data structures and documentation that provide desired features, functions and performance.",
+      "kind": "Scientific term",
+      "topic": "none",
+      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring.",
+      "solution": ""
+    },
+    {
+      "id": "DEF-2",
+      "paper": "DEF",
+      "num": "2",
+      "page": 66,
+      "q": "The systematic and disciplined approach to the development, operation and maintenance of software.",
+      "kind": "Scientific term",
+      "topic": "none",
+      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring.",
+      "solution": ""
+    },
+    {
+      "id": "DEF-3",
+      "paper": "DEF",
+      "num": "3",
+      "page": 66,
+      "q": "A reusable part of a software system that encapsulates data and processing.",
+      "kind": "Scientific term",
+      "topic": "none",
+      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring.",
+      "solution": ""
+    },
+    {
+      "id": "DEF-4",
+      "paper": "DEF",
+      "num": "4",
+      "page": 66,
+      "q": "The ability of a software component to be used in many different programs or systems.",
+      "kind": "Scientific term",
+      "topic": "none",
+      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring.",
+      "solution": ""
+    },
+    {
+      "id": "DEF-5",
+      "paper": "DEF",
+      "num": "5",
+      "page": 66,
+      "q": "The process of discovering, collecting and understanding the needs and expectations of stakeholders.",
+      "kind": "Scientific term",
+      "topic": "elicit",
+      "ref": "SRA_03 · slide 3",
+      "why": "Requirements elicitation means gathering information from stakeholders to understand their requirements.",
+      "solution": "Requirements elicitation"
+    },
+    {
+      "id": "DEF-6",
+      "paper": "DEF",
+      "num": "6",
+      "page": 66,
+      "q": "Any person, group or organization that affects or is affected by the system.",
+      "kind": "Scientific term",
+      "topic": "stake",
+      "ref": "SRA_03 · slide 4",
+      "why": "The stakeholder chart gives internal and external examples, but does not give the full definition in this prompt.",
+      "solution": ""
+    },
+    {
+      "id": "DEF-7",
+      "paper": "DEF",
+      "num": "7",
+      "page": 66,
+      "q": "Statements of services the system should provide, how it should react to particular inputs, and how it should behave in particular situations.",
+      "kind": "Scientific term",
+      "topic": "func",
+      "ref": "SRA_04 · slide 13",
+      "why": "Functional requirements state the services the system provides and how it reacts to inputs or situations.",
+      "solution": "Functional requirements"
+    },
+    {
+      "id": "DEF-8",
+      "paper": "DEF",
+      "num": "8",
+      "page": 66,
+      "q": "Constraints on the services or functions offered by the system, such as timing constraints, development process constraints, and standards.",
+      "kind": "Scientific term",
+      "topic": "non",
+      "ref": "SRA_04 · slide 14",
+      "why": "Non-functional requirements constrain services or functions, including timing, process and standards constraints.",
+      "solution": "Non-functional requirements"
+    },
+    {
+      "id": "DEF-9",
+      "paper": "DEF",
+      "num": "9",
+      "page": 67,
+      "q": "The process of checking that requirements define the system that the customer really wants.",
+      "kind": "Scientific term",
+      "topic": "validation",
+      "ref": "SRA_07 · slide 3",
+      "why": "Requirements validation checks whether the requirements define the system the customer really wants.",
+      "solution": "Requirements validation"
+    },
+    {
+      "id": "DEF-10",
+      "paper": "DEF",
+      "num": "10",
+      "page": 67,
+      "q": "Checking whether requirements are complete, consistent, correct and meet specified standards.",
+      "kind": "Scientific term",
+      "topic": "verify",
+      "ref": "SRA_07 · slides 4–5",
+      "why": "The slides cover completeness and consistency as validation checks. They do not name a separate process matching the whole prompt.",
+      "solution": ""
+    },
+    {
+      "id": "DEF-11",
+      "paper": "DEF",
+      "num": "11",
+      "page": 67,
+      "q": "It describes the extent to which documentation or code can be traced back to its point of origin.",
+      "kind": "Scientific term",
+      "topic": "goal",
+      "ref": "SRA_06 · slide 3",
+      "why": "Traceability links documentation or code to its origin to maintain quality and consistency through development.",
+      "solution": "Traceability"
+    },
+    {
+      "id": "DEF-12",
+      "paper": "DEF",
+      "num": "12",
+      "page": 67,
+      "q": "The process of verifying that requirements correspond to system components, design elements, and other deliverables.",
+      "kind": "Scientific term",
+      "topic": "fwd",
+      "ref": "SRA_06 · slide 8",
+      "why": "Forward tracing verifies that requirements correspond to components, design elements and other deliverables.",
+      "solution": "Forward traceability"
+    },
+    {
+      "id": "DEF-13",
+      "paper": "DEF",
+      "num": "13",
+      "page": 67,
+      "q": "The process of verifying why certain features were included in the system.",
+      "kind": "Scientific term",
+      "topic": "back",
+      "ref": "SRA_06 · slide 8",
+      "why": "Backward tracing asks why a feature was included. Forward tracing follows a requirement to its deliverables.",
+      "solution": "Backward traceability"
+    },
+    {
+      "id": "DEF-14",
+      "paper": "DEF",
+      "num": "14",
+      "page": 67,
+      "q": "Developing abstract models of a system, each representing a different view or perspective.",
+      "kind": "Scientific term",
+      "topic": "model",
+      "ref": "SRA_09 · slide 3",
+      "why": "System modeling develops abstract models that each represent a different view of the system.",
+      "solution": "System modeling"
+    },
+    {
+      "id": "DEF-15",
+      "paper": "DEF",
+      "num": "15",
+      "page": 67,
+      "q": "A standard graphical language used to visualize, specify and document software systems.",
+      "kind": "Scientific term",
+      "topic": "uml",
+      "ref": "SRA_09 · slide 4",
+      "why": "UML expands to Unified Modeling Language, the standard language for modeling software systems.",
+      "solution": "Unified Modeling Language (UML)"
+    },
+    {
+      "id": "DEF-16",
+      "paper": "DEF",
+      "num": "16",
+      "page": 67,
+      "q": "A graphic representation of the workflow of activities and step-by-step actions with support for selection, repetition, and concurrency.",
+      "kind": "Scientific term",
+      "topic": "activity",
+      "ref": "SRA_09 · slide 10",
+      "why": "Activity diagrams represent workflows and step-by-step actions, including selection, repetition and concurrency.",
+      "solution": "Activity diagram"
+    },
+    {
+      "id": "DEF-17",
+      "paper": "DEF",
+      "num": "17",
+      "page": 67,
+      "q": "Represents the interactions between actors and the functions provided by a system.",
+      "kind": "Scientific term",
+      "topic": "case",
+      "ref": "SRA_09 · slide 7",
+      "why": "Use case diagrams describe functional requirements, how actors interact at the system boundary and how the system responds.",
+      "solution": "Use case diagram"
+    },
+    {
+      "id": "DEF-18",
+      "paper": "DEF",
+      "num": "18",
+      "page": 67,
+      "q": "Describes how objects interact and the order in which messages are exchanged over time.",
+      "kind": "Scientific term",
+      "topic": "sequence",
+      "ref": "SRA_09 · slide 16",
+      "why": "A sequence diagram shows how objects work together and in what order.",
+      "solution": "Sequence diagram"
+    },
+    {
+      "id": "DEF-19",
+      "paper": "DEF",
+      "num": "19",
+      "page": 68,
+      "q": "A static structure diagram that describes a system by showing its classes, attributes, operations, and the relationships among objects.",
+      "kind": "Scientific term",
+      "topic": "class",
+      "ref": "SRA_09 · slide 20",
+      "why": "A class diagram shows static structure through classes, attributes, operations and relationships.",
+      "solution": "Class diagram"
+    },
+    {
+      "id": "DEF-20",
+      "paper": "DEF",
+      "num": "20",
+      "page": 68,
+      "q": "A diagram that models the behavior of a single object, specifying the sequence of events it goes through during its lifetime in response to events.",
+      "kind": "Scientific term",
+      "topic": "state",
+      "ref": "SRA_09 · slide 39",
+      "why": "A state diagram models one object and how its state changes in response to events over its lifetime.",
+      "solution": "State diagram"
+    },
+    {
+      "id": "DEF-21",
+      "paper": "DEF",
+      "num": "21",
+      "page": 68,
+      "q": "A manual spreadsheet or table that demonstrates the interconnections between requirements and business needs, other requirements, and/or deliverables.",
+      "kind": "Scientific term",
+      "topic": "matrix",
+      "ref": "SRA_06 · slide 10",
+      "why": "A requirements traceability matrix (RTM) is a table linking requirements to business needs, other requirements or deliverables.",
+      "solution": "Requirements traceability matrix (RTM)"
+    },
+    {
+      "id": "DEF-22",
+      "paper": "DEF",
+      "num": "22",
+      "page": 68,
+      "q": "The entire process of reusing domain knowledge in the production of new software systems.",
+      "kind": "Scientific term",
+      "topic": "domain",
+      "ref": "SRA_02 · slide 3",
+      "why": "Domain engineering reuses domain knowledge to produce new software systems.",
+      "solution": "Domain engineering"
+    },
+    {
+      "id": "DEF-23",
+      "paper": "DEF",
+      "num": "23",
+      "page": 68,
+      "q": "The process of identifying domains, bounding them, and discovering commonalities and variabilities among the systems in the domain.",
+      "kind": "Scientific term",
+      "topic": "bound",
+      "ref": "SRA_02 · slide 4",
+      "why": "Domain analysis identifies and bounds domains and finds commonalities and variations among their systems.",
+      "solution": "Domain analysis"
+    },
+    {
+      "id": "DEF-24",
+      "paper": "DEF",
+      "num": "24",
+      "page": 68,
+      "q": "The smallest unit of work in an Agile framework; an informal, natural language description of a feature written from the perspective of the end-user or customer.",
+      "kind": "Scientific term",
+      "topic": "story",
+      "ref": "SRA_08 · slide 9",
+      "why": "A user story is the smallest unit of agile work. It describes a feature in natural language from the end user’s perspective.",
+      "solution": "User story"
+    },
+    {
+      "id": "DEF-25",
+      "paper": "DEF",
+      "num": "25",
+      "page": 68,
+      "q": "An emergent, ordered list of everything known to be needed in the product, and the single source of work undertaken by the Scrum Team.",
+      "kind": "Scientific term",
+      "topic": "backlog",
+      "ref": "SRA_08 · slide 12",
+      "why": "The product backlog is the ordered, evolving list of product needs and the Scrum team’s single source of work.",
+      "solution": "Product backlog"
+    },
+    {
+      "id": "DEF-26",
+      "paper": "DEF",
+      "num": "26",
+      "page": 68,
+      "q": "An official statement of what the system developers should implement, which may include both user requirements and a detailed specification of system requirements.",
+      "kind": "Scientific term",
+      "topic": "srs",
+      "ref": "SRA_05 · slide 22",
+      "why": "The software requirements specification (SRS) states what developers should implement and can include both user and detailed system requirements.",
+      "solution": "Software requirements specification (SRS)"
+    },
+    {
+      "id": "DIA-1",
+      "paper": "DIA",
+      "num": "1",
+      "page": 69,
+      "q": "Draw an activity diagram for Student Registration System",
+      "kind": "Diagram",
+      "topic": "drawA",
+      "ref": "SRA_09 · slides 11–15",
+      "why": "Start with the initial node and connect activities with directional arrows. Label decision branches with conditions. Use forks and joins for concurrency and a final node for completion."
+    },
+    {
+      "id": "DIA-2",
+      "paper": "DIA",
+      "num": "2",
+      "page": 70,
+      "q": "Draw an activity diagram for Online Shopping",
+      "kind": "Diagram",
+      "topic": "drawA",
+      "ref": "SRA_09 · slides 11–15",
+      "why": "Start with the initial node and connect activities with directional arrows. Label decision branches with conditions. Use forks and joins for concurrency and a final node for completion."
+    },
+    {
+      "id": "DIA-3",
+      "paper": "DIA",
+      "num": "3",
+      "page": 71,
+      "q": "Draw an activity diagram for Borrowing and Returning a Book",
+      "kind": "Diagram",
+      "topic": "drawA",
+      "ref": "SRA_09 · slides 11–15",
+      "why": "Start with the initial node and connect activities with directional arrows. Label decision branches with conditions. Use forks and joins for concurrency and a final node for completion."
+    },
+    {
+      "id": "DIA-4",
+      "paper": "DIA",
+      "num": "4",
+      "page": 72,
+      "q": "Draw an activity diagram for ATM Withdrawal",
+      "kind": "Diagram",
+      "topic": "drawA",
+      "ref": "SRA_09 · slides 11–15",
+      "why": "Start with the initial node and connect activities with directional arrows. Label decision branches with conditions. Use forks and joins for concurrency and a final node for completion."
+    },
+    {
+      "id": "DIA-5",
+      "paper": "DIA",
+      "num": "5",
+      "page": 73,
+      "q": "Draw a use case diagram for Online Shopping System",
+      "kind": "Diagram",
+      "topic": "drawU",
+      "ref": "SRA_09 · slides 7–9",
+      "why": "Place actors outside the system boundary and use cases inside it. Connect actors to the functions they use. Check that the interactions and system responses are clear."
+    },
+    {
+      "id": "DIA-6",
+      "paper": "DIA",
+      "num": "6",
+      "page": 74,
+      "q": "Draw a use case diagram for Library Management System",
+      "kind": "Diagram",
+      "topic": "drawU",
+      "ref": "SRA_09 · slides 7–9",
+      "why": "Place actors outside the system boundary and use cases inside it. Connect actors to the functions they use. Check that the interactions and system responses are clear."
+    },
+    {
+      "id": "DIA-7",
+      "paper": "DIA",
+      "num": "7",
+      "page": 75,
+      "q": "Draw a use case diagram for University Registration",
+      "kind": "Diagram",
+      "topic": "drawU",
+      "ref": "SRA_09 · slides 7–9",
+      "why": "Place actors outside the system boundary and use cases inside it. Connect actors to the functions they use. Check that the interactions and system responses are clear."
+    },
+    {
+      "id": "DIA-8",
+      "paper": "DIA",
+      "num": "8",
+      "page": 76,
+      "q": "Draw a sequence diagram for User Login",
+      "kind": "Diagram",
+      "topic": "drawS",
+      "ref": "SRA_09 · slides 16–19",
+      "why": "Show participants and lifelines, then order the call and return messages. Mark activation periods and use an alternative fragment for mutually exclusive paths."
+    },
+    {
+      "id": "DIA-9",
+      "paper": "DIA",
+      "num": "9",
+      "page": 76,
+      "q": "Draw a sequence diagram for Online Payment",
+      "kind": "Diagram",
+      "topic": "drawS",
+      "ref": "SRA_09 · slides 16–19",
+      "why": "Show participants and lifelines, then order the call and return messages. Mark activation periods and use an alternative fragment for mutually exclusive paths."
+    },
+    {
+      "id": "DIA-10",
+      "paper": "DIA",
+      "num": "10",
+      "page": 77,
+      "q": "Draw a sequence diagram for Borrowing a Book",
+      "kind": "Diagram",
+      "topic": "drawS",
+      "ref": "SRA_09 · slides 16–19",
+      "why": "Show participants and lifelines, then order the call and return messages. Mark activation periods and use an alternative fragment for mutually exclusive paths."
+    },
+    {
+      "id": "DIA-11",
+      "paper": "DIA",
+      "num": "11",
+      "page": 77,
+      "q": "Draw a class diagram for Student Management System",
+      "kind": "Diagram",
+      "topic": "drawC",
+      "ref": "SRA_09 · slides 20–27",
+      "why": "Separate each class into name, attributes and operations. Show relationships and multiplicities. Use a hollow diamond for aggregation and a filled diamond for composition."
+    },
+    {
+      "id": "DIA-12",
+      "paper": "DIA",
+      "num": "12",
+      "page": 78,
+      "q": "Draw a class diagram for Online Shopping System",
+      "kind": "Diagram",
+      "topic": "drawC",
+      "ref": "SRA_09 · slides 20–27",
+      "why": "Separate each class into name, attributes and operations. Show relationships and multiplicities. Use a hollow diamond for aggregation and a filled diamond for composition."
+    },
+    {
+      "id": "DIA-13",
+      "paper": "DIA",
+      "num": "13",
+      "page": 79,
+      "q": "Draw a state diagram for Online Order",
+      "kind": "Diagram",
+      "topic": "drawT",
+      "ref": "SRA_09 · slides 39–42",
+      "why": "Follow one object from its first state. Show states and directed transitions, with triggers and guards where needed. Use a terminator if the process ends."
+    },
+    {
+      "id": "DIA-14",
+      "paper": "DIA",
+      "num": "14",
+      "page": 79,
+      "q": "Draw a state diagram for Student Registration",
+      "kind": "Diagram",
+      "topic": "drawT",
+      "ref": "SRA_09 · slides 39–42",
+      "why": "Follow one object from its first state. Show states and directed transitions, with triggers and guards where needed. Use a terminator if the process ends."
+    },
+    {
+      "id": "DIA-15",
+      "paper": "DIA",
+      "num": "15",
+      "page": 80,
+      "q": "Draw a state diagram for Traffic Light",
+      "kind": "Diagram",
+      "topic": "drawT",
+      "ref": "SRA_09 · slides 39–42",
+      "why": "Follow one object from its first state. Show states and directed transitions, with triggers and guards where needed. Use a terminator if the process ends."
+    },
+    {
+      "id": "DIA-16",
+      "paper": "DIA",
+      "num": "16",
+      "page": 80,
+      "q": "Draw an activity diagram for Login Process",
+      "kind": "Diagram",
+      "topic": "drawA",
+      "ref": "SRA_09 · slides 11–15",
+      "why": "Start with the initial node and connect activities with directional arrows. Label decision branches with conditions. Use forks and joins for concurrency and a final node for completion."
+    },
+    {
+      "id": "DIA-17",
+      "paper": "DIA",
+      "num": "17",
+      "page": 81,
+      "q": "Draw a class diagram for Bank Account System",
+      "kind": "Diagram",
+      "topic": "drawC",
+      "ref": "SRA_09 · slides 20–27",
+      "why": "Separate each class into name, attributes and operations. Show relationships and multiplicities. Use a hollow diamond for aggregation and a filled diamond for composition."
+    },
+    {
+      "id": "DIA-18",
+      "paper": "DIA",
+      "num": "18",
+      "page": 81,
+      "q": "Draw a state diagram for Order Lifecycle",
+      "kind": "Diagram",
+      "topic": "drawT",
+      "ref": "SRA_09 · slides 39–42",
+      "why": "Follow one object from its first state. Show states and directed transitions, with triggers and guards where needed. Use a terminator if the process ends."
+    },
+    {
+      "id": "LST-1",
+      "paper": "LST",
+      "num": "1",
+      "page": 82,
+      "q": "List three main components of Computer Software",
+      "kind": "List",
+      "topic": "none",
+      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring."
+    },
+    {
+      "id": "LST-2",
+      "paper": "LST",
+      "num": "2",
+      "page": 82,
+      "q": "List the Main characteristics of Software",
+      "kind": "List",
+      "topic": "none",
+      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring."
+    },
+    {
+      "id": "LST-3",
+      "paper": "LST",
+      "num": "3",
+      "page": 82,
+      "q": "List the Differences between Software and Hardware",
+      "kind": "List",
+      "topic": "none",
+      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring."
+    },
+    {
+      "id": "LST-4",
+      "paper": "LST",
+      "num": "4",
+      "page": 82,
+      "q": "List the Requirements Elicitation Techniques",
+      "kind": "List",
+      "topic": "tech",
+      "ref": "SRA_03 · slides 7–16 / SRA_04 · slides 5–12",
+      "why": "Interviews, brainstorming, focus groups, observation, prototyping and requirements workshops are the six techniques covered across SRA_03 and SRA_04."
+    },
+    {
+      "id": "LST-5",
+      "paper": "LST",
+      "num": "5",
+      "page": 82,
+      "q": "List the Steps of the Requirements Elicitation Process",
+      "kind": "List",
+      "topic": "phases",
+      "ref": "SRA_03 · slide 5",
+      "why": "Prepare for elicitation, conduct elicitation, then confirm the results for accuracy."
+    },
+    {
+      "id": "LST-6",
+      "paper": "LST",
+      "num": "6",
+      "page": 83,
+      "q": "List the Types of Stakeholders",
+      "kind": "List",
+      "topic": "types",
+      "ref": "SRA_03 · slide 4",
+      "why": "Internal stakeholders include owners and employees. External stakeholders include customers, suppliers and investors."
+    },
+    {
+      "id": "LST-7",
+      "paper": "LST",
+      "num": "7",
+      "page": 83,
+      "q": "List the Advantages of Interviews",
+      "kind": "List",
+      "topic": "benefits",
+      "ref": "SRA_03 · slide 9",
+      "why": "Interactive discussion, immediate follow-up to check understanding, increased participation and stronger stakeholder relationships."
+    },
+    {
+      "id": "LST-8",
+      "paper": "LST",
+      "num": "8",
+      "page": 83,
+      "q": "List the Types of Software Requirements",
+      "kind": "List",
+      "topic": "kinds",
+      "ref": "SRA_04 · slides 13–14",
+      "why": "Functional requirements specify services and behavior. Non-functional requirements constrain those services."
+    },
+    {
+      "id": "LST-9",
+      "paper": "LST",
+      "num": "9",
+      "page": 83,
+      "q": "List the Benefits of Requirements Traceability",
+      "kind": "List",
+      "topic": "rtmb",
+      "ref": "SRA_06 · slides 13–15",
+      "why": "Efficiency, isolated component testing, easier impact analysis, documentation of regulatory compliance and better team communication."
+    },
+    {
+      "id": "LST-10",
+      "paper": "LST",
+      "num": "10",
+      "page": 83,
+      "q": "List the Two types of Requirements Traceability",
+      "kind": "List",
+      "topic": "traces",
+      "ref": "SRA_06 · slide 8",
+      "why": "Forward tracing links requirements to deliverables. Backward tracing checks why features were included."
+    },
+    {
+      "id": "LST-11",
+      "paper": "LST",
+      "num": "11",
+      "page": 83,
+      "q": "List the Characteristics of good Traceability",
+      "kind": "List",
+      "topic": "quality",
+      "ref": "SRA_06 · slides 16–18",
+      "why": "Origin points, key associations, forward and backward links, technical specificity and auditability."
+    },
+    {
+      "id": "LST-12",
+      "paper": "LST",
+      "num": "12",
+      "page": 84,
+      "q": "List the Requirements Validation activities",
+      "kind": "List",
+      "topic": "activities",
+      "ref": "SRA_07 · slide 6",
+      "why": "Requirements reviews, test-case generation and prototyping help check the requirements against customer needs."
+    },
+    {
+      "id": "LST-13",
+      "paper": "LST",
+      "num": "13",
+      "page": 84,
+      "q": "List the Main categories of UML Diagrams (UML 2.5: 14 diagrams, 7 + 7)",
+      "kind": "List",
+      "topic": "categories",
+      "ref": "SRA_09 · slide 5",
+      "why": "UML 2.5 groups 14 diagrams into seven structural and seven behavioral diagrams. Four behavioral diagrams cover interactions."
+    },
+    {
+      "id": "LST-14",
+      "paper": "LST",
+      "num": "14",
+      "page": 84,
+      "q": "List the Elements of an Activity Diagram",
+      "kind": "List",
+      "topic": "elements",
+      "ref": "SRA_09 · slides 11–14",
+      "why": "Activities, start and final nodes, control flows, joins, forks, decisions, merges, flow finals, swimlanes, notes and send or receive signals."
+    },
+    {
+      "id": "LST-15",
+      "paper": "LST",
+      "num": "15",
+      "page": 84,
+      "q": "List the Components of a Use Case Diagram",
+      "kind": "List",
+      "topic": "notations",
+      "ref": "SRA_09 · slide 8",
+      "why": "System boundary, actors, use cases and their relationships — association, include, extend and generalization."
+    },
+    {
+      "id": "LST-16",
+      "paper": "LST",
+      "num": "16",
+      "page": 84,
+      "q": "List three sections of a Class Diagram",
+      "kind": "List",
+      "topic": "sections",
+      "ref": "SRA_09 · slide 21",
+      "why": "The top section holds the class name, the middle holds attributes and the bottom holds operations."
+    },
+    {
+      "id": "LST-17",
+      "paper": "LST",
+      "num": "17",
+      "page": 84,
+      "q": "List the Notations of a State Diagram",
+      "kind": "List",
+      "topic": "states",
+      "ref": "SRA_09 · slides 40–41",
+      "why": "State, first state, transition, terminator, trigger, guard, exit point and choice pseudostate."
+    },
+    {
+      "id": "LST-18",
+      "paper": "LST",
+      "num": "18",
+      "page": 85,
+      "q": "List the Types of checks during Requirements Validation",
+      "kind": "List",
+      "topic": "checks",
+      "ref": "SRA_07 · slides 4–5",
+      "why": "Validity, consistency, completeness, realism and verifiability checks."
+    },
+    {
+      "id": "LST-19",
+      "paper": "LST",
+      "num": "19",
+      "page": 85,
+      "q": "List the Principal stages of Requirements Change Management",
+      "kind": "List",
+      "topic": "change",
+      "ref": "SRA_07 · slide 10",
+      "why": "The three stages are problem analysis and change specification, change analysis and costing, and change implementation."
+    },
+    {
+      "id": "LST-20",
+      "paper": "LST",
+      "num": "20",
+      "page": 85,
+      "q": "List the 3 C's of a User Story",
+      "kind": "List",
+      "topic": "cs",
+      "ref": "SRA_08 · slide 10",
+      "why": "Card records the story, conversation clarifies it and confirmation uses acceptance criteria."
+    },
+    {
+      "id": "LST-21",
+      "paper": "LST",
+      "num": "21",
+      "page": 85,
+      "q": "List the Characteristics of a good User Story (INVEST)",
+      "kind": "List",
+      "topic": "invest",
+      "ref": "SRA_08 · slide 10",
+      "why": "Independent, negotiable, valuable, estimable, small and testable."
+    },
+    {
+      "id": "LST-22",
+      "paper": "LST",
+      "num": "22",
+      "page": 85,
+      "q": "List the DEEP characteristics of a Product Backlog",
+      "kind": "List",
+      "topic": "deep",
+      "ref": "SRA_08 · slide 12",
+      "why": "Detailed appropriately, estimated, emergent and prioritized."
+    },
+    {
+      "id": "LST-23",
+      "paper": "LST",
+      "num": "23",
+      "page": 85,
+      "q": "List the Main sections of an SRS document",
+      "kind": "List",
+      "topic": "structure",
+      "ref": "SRA_05 · slide 26",
+      "why": "Introduction, overall description, system features, external interface requirements, non-functional requirements and other requirements."
+    },
+    {
+      "id": "LST-24",
+      "paper": "LST",
+      "num": "24",
+      "page": 86,
+      "q": "List the Domain Engineering phases",
+      "kind": "List",
+      "topic": "domainph",
+      "ref": "SRA_02 · slide 8",
+      "why": "Domain analysis produces the model, domain design produces the architecture and domain implementation provides tools for generating programs."
+    },
+    {
+      "id": "LST-25",
+      "paper": "LST",
+      "num": "25",
+      "page": 86,
+      "q": "List the Types of changes during Maintenance",
+      "kind": "List",
+      "topic": "none",
+      "why": "The supplied lectures do not establish an answer to this prompt. It is saved for practice and excluded from scoring."
+    },
+    {
+      "id": "LST-26",
+      "paper": "LST",
+      "num": "26",
+      "page": 86,
+      "q": "List the Main characteristics of Agile",
+      "kind": "List",
+      "topic": "agilelist",
+      "ref": "SRA_08 · slide 21",
+      "why": "Continuous adaptation, transparency, listening, collaboration, efficient communication, customer satisfaction, fast delivery, frequent testing and quality products."
+    },
+    {
+      "id": "LST-27",
+      "paper": "LST",
+      "num": "27",
+      "page": 86,
+      "q": "List the Main Software Process Models",
+      "kind": "List",
+      "topic": "models",
+      "ref": "SRA_08 · slides 3–4",
+      "why": "The slides compare Waterfall and Agile. They do not give an exhaustive list of process models."
+    }
+  ]
+}
